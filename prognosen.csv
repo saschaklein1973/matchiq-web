@@ -101,15 +101,15 @@ spiel_id,spiel,wettbewerb,anpfiff,erstellt,richtung,linie,wahrscheinlichkeit,mod
 561962,Stoke City FC – Millwall FC,Championship,2026-11-25T20:00:00Z,2026-11-18T17:46:34+00:00,Über,1.5,0.7675,MatchIQ-V3-Poisson,12,13,gewonnen,2:1,3,2026-11-27T04:16:34+00:00
 555091,CA Mineiro – SC Corinthians Paulista,Campeonato Brasileiro Série A,2026-11-25T23:00:00Z,2026-11-18T17:46:34+00:00,Über,1.5,0.7369,MatchIQ-V3-Poisson,15,15,gewonnen,1:1,2,2026-11-27T04:16:34+00:00
 555108,São Paulo FC – Clube do Remo,Campeonato Brasileiro Série A,2026-11-26T23:00:00Z,2026-11-18T17:46:34+00:00,Unter,3.5,0.7545,MatchIQ-V3-Poisson,15,15,verloren,3:1,4,2026-11-28T07:52:46+00:00
-558820,FC Groningen – Willem II Tilburg,Eredivisie,2026-11-27T19:00:00Z,2026-11-19T07:34:01+00:00,Über,2.5,0.7384,MatchIQ-V3-Poisson,9,12,offen,,,
-565869,SV Werder Bremen – Borussia Mönchengladbach,Bundesliga,2026-11-27T19:30:00Z,2026-11-19T07:34:01+00:00,Unter,4.5,0.742,MatchIQ-V3-Poisson,9,7,offen,,,
-558515,Venezia FC – Bologna FC 1909,Serie A,2026-11-27T19:45:00Z,2026-11-19T07:34:01+00:00,Über,1.5,0.7523,MatchIQ-V3-Poisson,11,12,offen,,,
-559616,Stade Brestois 29 – Paris FC,Ligue 1,2026-11-27T19:45:00Z,2026-11-19T07:34:01+00:00,Unter,3.5,0.7347,MatchIQ-V3-Poisson,9,9,offen,,,
-560658,Nottingham Forest FC – Chelsea FC,Premier League,2026-11-27T20:00:00Z,2026-11-19T07:34:01+00:00,Unter,3.5,0.7348,MatchIQ-V3-Poisson,9,10,offen,,,
-561968,Southampton FC – Middlesbrough FC,Championship,2026-11-27T20:00:00Z,2026-11-19T07:34:01+00:00,Über,1.5,0.7685,MatchIQ-V3-Poisson,13,15,offen,,,
-564765,Levante UD – Real Racing Club de Santander,Primera Division,2026-11-27T20:00:00Z,2026-11-19T07:34:01+00:00,Unter,4.5,0.744,MatchIQ-V3-Poisson,12,11,offen,,,
-567361,CS Marítimo – CD Nacional,Primeira Liga,2026-11-27T20:15:00Z,2026-11-19T07:34:01+00:00,Über,1.5,0.7556,MatchIQ-V3-Poisson,9,11,offen,,,
-555105,Fluminense FC – Cruzeiro EC,Campeonato Brasileiro Série A,2026-11-27T23:00:00Z,2026-11-19T07:34:01+00:00,Über,1.5,0.788,MatchIQ-V3-Poisson,15,14,offen,,,
+558820,FC Groningen – Willem II Tilburg,Eredivisie,2026-11-27T19:00:00Z,2026-11-19T07:34:01+00:00,Über,2.5,0.7384,MatchIQ-V3-Poisson,9,12,verloren,1:1,2,2026-11-29T16:57:50+00:00
+565869,SV Werder Bremen – Borussia Mönchengladbach,Bundesliga,2026-11-27T19:30:00Z,2026-11-19T07:34:01+00:00,Unter,4.5,0.742,MatchIQ-V3-Poisson,9,7,verloren,3:3,6,2026-11-29T16:57:50+00:00
+558515,Venezia FC – Bologna FC 1909,Serie A,2026-11-27T19:45:00Z,2026-11-19T07:34:01+00:00,Über,1.5,0.7523,MatchIQ-V3-Poisson,11,12,verloren,0:0,0,2026-11-29T16:57:50+00:00
+559616,Stade Brestois 29 – Paris FC,Ligue 1,2026-11-27T19:45:00Z,2026-11-19T07:34:01+00:00,Unter,3.5,0.7347,MatchIQ-V3-Poisson,9,9,gewonnen,1:0,1,2026-11-29T16:57:50+00:00
+560658,Nottingham Forest FC – Chelsea FC,Premier League,2026-11-27T20:00:00Z,2026-11-19T07:34:01+00:00,Unter,3.5,0.7348,MatchIQ-V3-Poisson,9,10,verloren,3:2,5,2026-11-29T16:57:50+00:00
+561968,Southampton FC – Middlesbrough FC,Championship,2026-11-27T20:00:00Z,2026-11-19T07:34:01+00:00,Über,1.5,0.7685,MatchIQ-V3-Poisson,13,15,gewonnen,2:0,2,2026-11-29T16:57:50+00:00
+564765,Levante UD – Real Racing Club de Santander,Primera Division,2026-11-27T20:00:00Z,2026-11-19T07:34:01+00:00,Unter,4.5,0.744,MatchIQ-V3-Poisson,12,11,gewonnen,1:3,4,2026-11-29T16:57:50+00:00
+567361,CS Marítimo – CD Nacional,Primeira Liga,2026-11-27T20:15:00Z,2026-11-19T07:34:01+00:00,Über,1.5,0.7556,MatchIQ-V3-Poisson,9,11,gewonnen,1:2,3,2026-11-29T16:57:50+00:00
+555105,Fluminense FC – Cruzeiro EC,Campeonato Brasileiro Série A,2026-11-27T23:00:00Z,2026-11-19T07:34:01+00:00,Über,1.5,0.788,MatchIQ-V3-Poisson,15,14,verloren,0:1,1,2026-11-29T16:57:50+00:00
 561969,Blackburn Rovers FC – Charlton Athletic FC,Championship,2026-11-28T12:30:00Z,2026-11-20T10:03:46+00:00,Über,1.5,0.7778,MatchIQ-V3-Poisson,13,14,offen,,,
 561972,Lincoln City FC – Wolverhampton Wanderers FC,Championship,2026-11-28T12:30:00Z,2026-11-20T10:03:46+00:00,Über,1.5,0.7808,MatchIQ-V3-Poisson,14,14,offen,,,
 561973,Preston North End FC – Norwich City FC,Championship,2026-11-28T12:30:00Z,2026-11-20T10:03:46+00:00,Unter,3.5,0.6323,MatchIQ-V3-Poisson,13,14,offen,,,
@@ -148,12 +148,12 @@ spiel_id,spiel,wettbewerb,anpfiff,erstellt,richtung,linie,wahrscheinlichkeit,mod
 564762,Real Madrid CF – Deportivo Alavés,Primera Division,2026-11-28T20:00:00Z,2026-11-20T10:03:46+00:00,Unter,3.5,0.6398,MatchIQ-V3-Poisson,12,12,offen,,,
 576807,SE Palmeiras – Estudiantes de La Plata,Copa Libertadores,2026-11-28T20:00:00Z,2026-11-20T10:03:46+00:00,Unter,4.5,0.7907,MatchIQ-V3-Poisson,6,6,offen,,,
 567356,Vitória SC – CF Estrela da Amadora,Primeira Liga,2026-11-28T20:30:00Z,2026-11-20T10:03:46+00:00,Über,1.5,0.7678,MatchIQ-V3-Poisson,11,11,offen,,,
-555101,Botafogo FR – EC Bahia,Campeonato Brasileiro Série A,2026-11-29T00:00:00Z,2026-11-19T07:34:01+00:00,Über,1.5,0.7453,MatchIQ-V3-Poisson,15,15,offen,,,
-558827,ADO Den Haag – FC Utrecht,Eredivisie,2026-11-29T11:15:00Z,2026-11-21T17:35:07+00:00,Über,2.5,0.6984,MatchIQ-V3-Poisson,12,9,offen,,,
-558517,Udinese Calcio – ACF Fiorentina,Serie A,2026-11-29T11:30:00Z,2026-11-21T17:35:07+00:00,Unter,4.5,0.7894,MatchIQ-V3-Poisson,10,10,offen,,,
-560656,Everton FC – Liverpool FC,Premier League,2026-11-29T12:00:00Z,2026-11-21T17:35:07+00:00,Unter,3.5,0.7556,MatchIQ-V3-Poisson,10,10,offen,,,
-561976,Swansea City AFC – Cardiff City FC,Championship,2026-11-29T12:00:00Z,2026-11-21T17:35:07+00:00,Über,1.5,0.7678,MatchIQ-V3-Poisson,13,13,offen,,,
-564761,Valencia CF – CA Osasuna,Primera Division,2026-11-29T13:00:00Z,2026-11-21T17:35:07+00:00,Über,1.5,0.7769,MatchIQ-V3-Poisson,13,12,offen,,,
+555101,Botafogo FR – EC Bahia,Campeonato Brasileiro Série A,2026-11-29T00:00:00Z,2026-11-19T07:34:01+00:00,Über,1.5,0.7453,MatchIQ-V3-Poisson,15,15,gewonnen,1:2,3,2026-11-29T16:57:50+00:00
+558827,ADO Den Haag – FC Utrecht,Eredivisie,2026-11-29T11:15:00Z,2026-11-21T17:35:07+00:00,Über,2.5,0.6984,MatchIQ-V3-Poisson,12,9,gewonnen,3:4,7,2026-11-29T16:57:50+00:00
+558517,Udinese Calcio – ACF Fiorentina,Serie A,2026-11-29T11:30:00Z,2026-11-21T17:35:07+00:00,Unter,4.5,0.7894,MatchIQ-V3-Poisson,10,10,gewonnen,1:0,1,2026-11-29T16:57:50+00:00
+560656,Everton FC – Liverpool FC,Premier League,2026-11-29T12:00:00Z,2026-11-21T17:35:07+00:00,Unter,3.5,0.7556,MatchIQ-V3-Poisson,10,10,gewonnen,1:1,2,2026-11-29T16:57:50+00:00
+561976,Swansea City AFC – Cardiff City FC,Championship,2026-11-29T12:00:00Z,2026-11-21T17:35:07+00:00,Über,1.5,0.7678,MatchIQ-V3-Poisson,13,13,gewonnen,3:0,3,2026-11-29T16:57:50+00:00
+564761,Valencia CF – CA Osasuna,Primera Division,2026-11-29T13:00:00Z,2026-11-21T17:35:07+00:00,Über,1.5,0.7769,MatchIQ-V3-Poisson,13,12,gewonnen,1:2,3,2026-11-29T16:57:50+00:00
 558821,Fortuna Sittard – SC Heerenveen,Eredivisie,2026-11-29T13:30:00Z,2026-11-21T17:35:07+00:00,Unter,4.5,0.793,MatchIQ-V3-Poisson,11,11,offen,,,
 558824,Feyenoord Rotterdam – AFC Ajax,Eredivisie,2026-11-29T13:30:00Z,2026-11-21T17:35:07+00:00,Über,2.5,0.6776,MatchIQ-V3-Poisson,11,10,offen,,,
 558509,US Sassuolo Calcio – SSC Napoli,Serie A,2026-11-29T14:00:00Z,2026-11-21T17:35:07+00:00,Unter,4.5,0.7808,MatchIQ-V3-Poisson,10,12,offen,,,
@@ -284,3 +284,7 @@ spiel_id,spiel,wettbewerb,anpfiff,erstellt,richtung,linie,wahrscheinlichkeit,mod
 559607,Olympique de Marseille – OGC Nice,Ligue 1,2026-12-06T19:45:00Z,2026-11-28T07:52:46+00:00,Unter,3.5,0.6403,MatchIQ-V3-Poisson,10,10,offen,,,
 564771,Club Atlético de Madrid – Real Betis Balompié,Primera Division,2026-12-06T20:00:00Z,2026-11-28T07:52:46+00:00,Über,1.5,0.7368,MatchIQ-V3-Poisson,12,13,offen,,,
 567373,FC Famalicão – Académico de Viseu FC,Primeira Liga,2026-12-06T20:30:00Z,2026-11-28T07:52:46+00:00,Unter,3.5,0.7593,MatchIQ-V3-Poisson,11,9,offen,,,
+558506,Venezia FC – US Sassuolo Calcio,Serie A,2026-12-07T17:30:00Z,2026-11-29T16:57:50+00:00,Über,1.5,0.7809,MatchIQ-V3-Poisson,13,11,offen,,,
+558503,ACF Fiorentina – Cagliari Calcio,Serie A,2026-12-07T19:45:00Z,2026-11-29T16:57:50+00:00,Über,1.5,0.7728,MatchIQ-V3-Poisson,12,13,offen,,,
+564769,Sevilla FC – Málaga CF,Primera Division,2026-12-07T20:00:00Z,2026-11-29T16:57:50+00:00,Unter,3.5,0.7722,MatchIQ-V3-Poisson,12,11,offen,,,
+567367,FC Alverca – Moreirense FC,Primeira Liga,2026-12-07T20:15:00Z,2026-11-29T16:57:50+00:00,Über,1.5,0.7386,MatchIQ-V3-Poisson,9,10,offen,,,
