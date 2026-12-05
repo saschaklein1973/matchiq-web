@@ -1,10 +1,10 @@
 {
-  "stand": "2026-12-05T13:23:25+00:00",
+  "stand": "2026-12-05T21:54:45+00:00",
   "prognosen": 381,
-  "offen": 170,
-  "ausgewertet": 211,
-  "gewonnen": 159,
+  "offen": 164,
+  "ausgewertet": 217,
+  "gewonnen": 165,
   "verloren": 52,
-  "trefferquote_prozent": 75.4,
+  "trefferquote_prozent": 76.0,
   "hinweis": "Virtueller Test ohne Wettquoten oder nachgewiesenen finanziellen Vorteil."
 }

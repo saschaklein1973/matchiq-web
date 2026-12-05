@@ -217,12 +217,12 @@ spiel_id,spiel,wettbewerb,anpfiff,erstellt,richtung,linie,wahrscheinlichkeit,mod
 561979,Sheffield United FC – West Ham United FC,Championship,2026-12-04T20:00:00Z,2026-11-26T10:57:20+00:00,Über,1.5,0.7942,MatchIQ-V3-Poisson,15,15,offen,,,
 564770,Deportivo Alavés – RCD Espanyol de Barcelona,Primera Division,2026-12-04T20:00:00Z,2026-11-26T10:57:20+00:00,Unter,3.5,0.7519,MatchIQ-V3-Poisson,13,12,offen,,,
 567365,Sporting Clube de Portugal – CS Marítimo,Primeira Liga,2026-12-04T20:15:00Z,2026-11-26T10:57:20+00:00,Unter,3.5,0.6418,MatchIQ-V3-Poisson,11,9,offen,,,
-560676,Chelsea FC – Liverpool FC,Premier League,2026-12-05T12:30:00Z,2026-11-27T04:16:34+00:00,Unter,3.5,0.6413,MatchIQ-V3-Poisson,11,11,offen,,,
-561977,Bristol City FC – Swansea City AFC,Championship,2026-12-05T12:30:00Z,2026-11-27T04:16:34+00:00,Über,1.5,0.7429,MatchIQ-V3-Poisson,15,15,offen,,,
-561983,Bolton Wanderers FC – Blackburn Rovers FC,Championship,2026-12-05T12:30:00Z,2026-11-27T04:16:34+00:00,Über,1.5,0.7971,MatchIQ-V3-Poisson,15,15,offen,,,
-561984,Watford FC – Millwall FC,Championship,2026-12-05T12:30:00Z,2026-11-27T04:16:34+00:00,Über,1.5,0.7465,MatchIQ-V3-Poisson,14,15,offen,,,
-561988,Middlesbrough FC – Derby County FC,Championship,2026-12-05T12:30:00Z,2026-11-27T04:16:34+00:00,Unter,3.5,0.645,MatchIQ-V3-Poisson,15,15,offen,,,
-564772,Real Racing Club de Santander – RC Deportivo La Coruña,Primera Division,2026-12-05T13:00:00Z,2026-11-27T04:16:34+00:00,Unter,4.5,0.7986,MatchIQ-V3-Poisson,12,13,offen,,,
+560676,Chelsea FC – Liverpool FC,Premier League,2026-12-05T12:30:00Z,2026-11-27T04:16:34+00:00,Unter,3.5,0.6413,MatchIQ-V3-Poisson,11,11,gewonnen,3:0,3,2026-12-05T21:54:45+00:00
+561977,Bristol City FC – Swansea City AFC,Championship,2026-12-05T12:30:00Z,2026-11-27T04:16:34+00:00,Über,1.5,0.7429,MatchIQ-V3-Poisson,15,15,gewonnen,2:4,6,2026-12-05T21:54:45+00:00
+561983,Bolton Wanderers FC – Blackburn Rovers FC,Championship,2026-12-05T12:30:00Z,2026-11-27T04:16:34+00:00,Über,1.5,0.7971,MatchIQ-V3-Poisson,15,15,gewonnen,3:1,4,2026-12-05T21:54:45+00:00
+561984,Watford FC – Millwall FC,Championship,2026-12-05T12:30:00Z,2026-11-27T04:16:34+00:00,Über,1.5,0.7465,MatchIQ-V3-Poisson,14,15,gewonnen,1:2,3,2026-12-05T21:54:45+00:00
+561988,Middlesbrough FC – Derby County FC,Championship,2026-12-05T12:30:00Z,2026-11-27T04:16:34+00:00,Unter,3.5,0.645,MatchIQ-V3-Poisson,15,15,gewonnen,1:1,2,2026-12-05T21:54:45+00:00
+564772,Real Racing Club de Santander – RC Deportivo La Coruña,Primera Division,2026-12-05T13:00:00Z,2026-11-27T04:16:34+00:00,Unter,4.5,0.7986,MatchIQ-V3-Poisson,12,13,gewonnen,1:2,3,2026-12-05T21:54:45+00:00
 558507,AC Monza – Como 1907,Serie A,2026-12-05T14:00:00Z,2026-11-27T04:16:34+00:00,Über,1.5,0.7973,MatchIQ-V3-Poisson,10,12,offen,,,
 565875,1. FC Union Berlin – Hamburger SV,Bundesliga,2026-12-05T14:30:00Z,2026-11-27T04:16:34+00:00,Über,1.5,0.7948,MatchIQ-V3-Poisson,8,9,offen,,,
 565877,Bayer 04 Leverkusen – Borussia Mönchengladbach,Bundesliga,2026-12-05T14:30:00Z,2026-11-27T04:16:34+00:00,Über,2.5,0.6755,MatchIQ-V3-Poisson,8,8,offen,,,
