@@ -142,6 +142,8 @@
       <h3>📈 Auswertung nach Torlinie und Liga</h3>
       <p class="muted">Nur bereits entschiedene Prognosen zählen zur Trefferquote. Die Modellschätzung bleibt unverändert.</p>
       <div id="erfolge-auswertung">Auswertung wird geladen ...</div>
+      <h3>🎯 Modellgenauigkeit · 2.2</h3>
+      <div id="erfolge-kalibrierung">Modellanalyse wird geladen ...</div>
       <h3>📋 Prognoseverlauf</h3>
       <div class="filters" id="erfolge-filter" aria-label="Prognosen filtern">
         <button type="button" data-status="alle" aria-pressed="true">Alle</button>
@@ -543,6 +545,47 @@
       }
     }
 
+function zeigeKalibrierung() {
+  const ziel = $("erfolge-kalibrierung");
+  ziel.replaceChildren();
+  const entschieden = gespeichertePrognosen.filter(r => r.status === "gewonnen" || r.status === "verloren");
+  const daten = entschieden.filter(r => typeof r.wahrscheinlichkeit === "number" && Number.isFinite(r.wahrscheinlichkeit) && r.wahrscheinlichkeit >= 0 && r.wahrscheinlichkeit <= 1);
+  const grid = elem("div", undefined, "stats-grid");
+  grid.appendChild(statistikKachel("Meilenstein: 500 Auswertungen", entschieden.length + " / 500"));
+  const progress = elem("progress"); progress.max = 500; progress.value = Math.min(500, entschieden.length); progress.style.width = "100%"; progress.setAttribute("aria-label", "Fortschritt bis 500 Auswertungen");
+  ziel.appendChild(grid); ziel.appendChild(progress);
+  ziel.appendChild(elem("p", entschieden.length >= 500 ? "Meilenstein erreicht." : `Noch ${500-entschieden.length} Auswertungen bis zum Meilenstein.`, "muted"));
+  if (!daten.length) { ziel.appendChild(elem("p", "Keine entschiedenen Prognosen mit gültiger Modellwahrscheinlichkeit.", "muted")); return; }
+  function werte(rows) {
+    const n = rows.length;
+    const erwartet = 100 * rows.reduce((a,r)=>a+r.wahrscheinlichkeit,0)/n;
+    const erreicht = 100 * rows.filter(r=>r.status === "gewonnen").length/n;
+    return {n, erwartet, erreicht, diff:erreicht-erwartet};
+  }
+  const pp = v => (v > 0 ? "+" : "") + v.toLocaleString("de-DE", {minimumFractionDigits:1, maximumFractionDigits:1}) + " PP";
+  const g = werte(daten), k = elem("div", undefined, "stats-grid");
+  k.appendChild(statistikKachel("Erwartete Trefferquote", prozent(g.erwartet)));
+  k.appendChild(statistikKachel("Tatsächliche Trefferquote", prozent(g.erreicht)));
+  k.appendChild(statistikKachel("Abweichung", pp(g.diff)));
+  ziel.appendChild(k);
+  ziel.appendChild(elem("p", `${daten.length} von ${entschieden.length} entschiedenen Prognosen mit gültiger Wahrscheinlichkeit. Negative Abweichung: Modell war im Mittel zu optimistisch; positive: zu pessimistisch. Zufallsschwankungen sind möglich.`, "muted"));
+  function panel(titel, key) {
+    const gruppen = new Map();
+    for (const r of daten) { const name = key(r); if (!gruppen.has(name)) gruppen.set(name, []); gruppen.get(name).push(r); }
+    const box = elem("section", undefined, "breakdown-panel"); box.appendChild(elem("h4", titel));
+    const wrap = elem("div", undefined, "stats-list"); wrap.style.overflowX = "auto";
+    const table = elem("table", undefined, "stats-table"), head = elem("tr"), thead = elem("thead"), body = elem("tbody");
+    for (const label of ["Kategorie", "Tipps", "Erwartet", "Erreicht", "Differenz"]) head.appendChild(elem("th", label));
+    thead.appendChild(head); table.appendChild(thead);
+    for (const [name, rows] of gruppen) { const v = werte(rows), tr = elem("tr"); for (const val of [name, String(v.n), prozent(v.erwartet), prozent(v.erreicht), pp(v.diff)]) tr.appendChild(elem("td", val)); body.appendChild(tr); }
+    table.appendChild(body); wrap.appendChild(table); box.appendChild(wrap); ziel.appendChild(box);
+  }
+  panel("Wahrscheinlichkeitsbereiche", r => { const p = Math.min(95, Math.floor(r.wahrscheinlichkeit*20)*5); return `${p} bis ${p+5} %${p===95?"":" (exkl. Obergrenze)"}`; });
+  panel("Abweichung nach Torlinie", r => `${r.richtung || "Unbekannt"} ${String(r.linie ?? "?").replace(".", ",")} Tore`);
+  panel("Abweichung nach Liga", r => { const l = r.liga || r.wettbewerb || r.competition; return typeof l === "string" ? l : l?.name || "Unbekannt"; });
+  ziel.appendChild(elem("p", "Kleine Gruppen sind wenig aussagekräftig. Diese Auswertung ändert das Modell nicht und belegt keine Rentabilität.", "muted"));
+}
+
    function zeigeErfolgsverlauf() {
      const ziel = $("erfolge-verlauf");
      ziel.replaceChildren();
@@ -605,6 +648,7 @@
        statistikGeladen = true;
         zeigeErfolgsTrend();
         zeigeErfolgsAuswertung();
+        zeigeKalibrierung();
         zeigeErfolgsverlauf();
      } catch (fehler) {
        statistikGeladen = false;
@@ -612,6 +656,7 @@
         $("erfolge-verlauf").textContent = "Prognoseverlauf derzeit nicht verfügbar.";
         $("erfolge-auswertung").textContent = "Auswertung derzeit nicht verfügbar.";
         $("erfolge-trend").textContent = "Entwicklung derzeit nicht verfügbar.";
+        $("erfolge-kalibrierung").textContent = "Modellanalyse derzeit nicht verfügbar.";
        $("erfolge-stand").textContent = "";
        console.error("MatchIQ Erfolgsstatistik:", fehler);
      }
