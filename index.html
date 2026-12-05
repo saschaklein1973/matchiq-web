@@ -4,8 +4,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101820">
-  <title>MatchIQ – Sportanalysen</title>
+  <meta name="theme-color" content="#151f2d">
+  <title>MatchIQ 3.0 – Premium Edition</title>
   <style>
     * { box-sizing: border-box; }
     body {
@@ -95,7 +95,46 @@
       font-weight: bold;
       cursor: pointer;
     }
-  </style>
+  /* Premium visual layer – no changes to prediction logic */
+:root { color-scheme:dark; --accent:#66e8d1; --ink:#eaf3fb; --dim:#b3c5d5; }
+body {font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif; color:var(--ink); background:radial-gradient(ellipse at 12% 0%,#25485b 0%,transparent 42%),radial-gradient(ellipse at 100% 30%,#24324e 0%,transparent 45%),#151f2d; min-height:100vh; background-attachment:fixed;}
+header {max-width:1000px;margin:auto;padding:32px 24px 24px;background:transparent;border-bottom:1px solid #ffffff15;}
+header h1 {font-size:clamp(2rem,6vw,3rem);letter-spacing:-.06em;color:#eaf8ff;text-shadow:0 4px 20px #70e8d344;}
+header h1::after {content:'3.0 / PREMIUM';display:block;font-size:.65rem;letter-spacing:.24em;color:var(--accent);margin-top:8px;font-weight:600;}
+.subtitle {color:var(--dim);margin-bottom:0;}
+main {max-width:1000px;padding:22px;}
+.card {background:linear-gradient(145deg,#2c4054e8,#1b293be8 65%);border:1px solid #a6d7f326;border-radius:26px;box-shadow:0 20px 45px #08111d66,inset 0 1px 0 #ffffff17;padding:24px;min-width:0;}
+h2 {font-size:clamp(1.25rem,4vw,1.7rem);letter-spacing:-.035em;margin-top:0;} h3 {margin-top:30px;letter-spacing:-.02em;} h4 {color:#d9edf8;}
+.muted,.match-details .match-meta {color:var(--dim);line-height:1.55;}
+.nav {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;padding:8px;background:#111e2d88;border:1px solid #ffffff15;border-radius:22px;box-shadow:inset 0 3px 12px #080f1c55;margin-bottom:22px;}
+button,.nav-button {font:600 .9rem -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;min-height:44px;color:#102b32;background:linear-gradient(155deg,#b0f5e7,#58d8c5);border:1px solid #baf9ed66;border-radius:14px;box-shadow:0 5px 0 #226f70,0 8px 18px #09182555,inset 0 1px 0 #ffffff55;transition:transform .18s,box-shadow .18s;}
+.nav-button,.filters button[aria-pressed='false'] {color:#dbe9f5;background:linear-gradient(145deg,#394e64,#243449);border-color:#ffffff20;box-shadow:0 4px 0 #142235,inset 0 1px 0 #ffffff15;}
+.nav-button[aria-pressed='true'] {background:linear-gradient(145deg,#b0f5e7,#58d8c5);color:#102b32;}
+button:active {transform:translateY(3px);box-shadow:inset 0 2px 6px #0003;} button:focus-visible {outline:2px solid #e8ffff;outline-offset:3px;}
+.stat-box,.breakdown-panel,.prediction,.sport {background:linear-gradient(145deg,#3b5269,#26394e 75%);border:1px solid #b4d7f024;border-radius:19px;box-shadow:0 8px 18px #0b152d55,inset 0 1px 0 #ffffff19;min-width:0;}
+.stat-box {position:relative;overflow:hidden;padding:18px;}
+.stat-box::before {content:'';position:absolute;top:0;left:15%;right:15%;height:1px;background:linear-gradient(90deg,transparent,#a4e8f4aa,transparent);pointer-events:none;}
+.stat-box .number {font-size:clamp(1.4rem,4vw,2.1rem);letter-spacing:-.045em;font-variant-numeric:tabular-nums;overflow-wrap:anywhere;}
+.green,.status-won,.prediction strong,.recommendation .pick,.match-details summary::after {color:#86e8c9;}
+.status-lost,.error {color:#ffb6b1;}
+.breakdown-grid {gap:16px;} .breakdown-panel {padding:16px;margin-bottom:14px;}
+.stats-list {max-width:100%;overflow-x:auto;overscroll-behavior-x:contain;}
+.stats-table {font-variant-numeric:tabular-nums;table-layout:auto;}
+.stats-table th,.stats-table td {border-color:#d6e8ff20;padding:11px 7px;overflow-wrap:anywhere;}
+.stats-table th {color:#c3d6e6;font-weight:600;}
+.breakdown-panel .stats-table th:not(:first-child),.breakdown-panel .stats-table td:not(:first-child) {text-align:right;white-space:nowrap;}
+#erfolge-kalibrierung .stats-table {font-size:.82rem;}
+.trend-chart {background:linear-gradient(160deg,#314a60,#17283c);border:1px solid #b4d7f024;box-shadow:inset 0 4px 18px #091a2c66,0 8px 20px #0b152d44;border-radius:20px;}
+.trend-chart polyline {filter:drop-shadow(0 3px 4px #58e69b55);}
+progress {appearance:none;-webkit-appearance:none;height:15px;border:1px solid #8cc9d333;border-radius:20px;overflow:hidden;background:#142639;accent-color:#66e8d1;box-shadow:inset 0 2px 6px #0005;}
+progress::-webkit-progress-bar {background:#142639;border-radius:20px;}
+progress::-webkit-progress-value {background:linear-gradient(180deg,#b7f9e9,#52d5bf 55%,#269d99);border-radius:20px;transition:width .5s ease;}
+progress::-moz-progress-bar {background:linear-gradient(180deg,#b7f9e9,#52d5bf 55%,#269d99);border-radius:20px;}
+@media(max-width:700px){.nav{grid-template-columns:repeat(2,minmax(0,1fr));}.breakdown-grid{grid-template-columns:1fr;}}
+@media(max-width:520px){header{padding:24px 16px 18px;}main{padding:12px;}.card{padding:15px;border-radius:22px;}.nav{gap:8px;padding:7px;}.nav-button{padding:10px 5px;font-size:.83rem;}.stat-box{padding:13px;}.breakdown-panel{padding:10px;}.stats-table th,.stats-table td{padding:9px 4px;}.breakdown-panel .stats-table{font-size:.76rem;}#erfolge-kalibrierung .stats-table{font-size:.68rem;}#erfolge-kalibrierung .stats-table th:not(:first-child),#erfolge-kalibrierung .stats-table td:not(:first-child){white-space:normal;overflow-wrap:normal;}#erfolge-kalibrierung .stats-table th{overflow-wrap:anywhere;}.stats-grid{gap:9px;}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;}}
+
+</style>
 </head>
 <body>
   <header>
@@ -142,7 +181,7 @@
       <h3>📈 Auswertung nach Torlinie und Liga</h3>
       <p class="muted">Nur bereits entschiedene Prognosen zählen zur Trefferquote. Die Modellschätzung bleibt unverändert.</p>
       <div id="erfolge-auswertung">Auswertung wird geladen ...</div>
-      <h3>🎯 Modellgenauigkeit · 2.2</h3>
+      <h3>🎯 Modellgenauigkeit · 3.0</h3>
       <div id="erfolge-kalibrierung">Modellanalyse wird geladen ...</div>
       <h3>📋 Prognoseverlauf</h3>
       <div class="filters" id="erfolge-filter" aria-label="Prognosen filtern">
