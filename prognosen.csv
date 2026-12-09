@@ -288,18 +288,18 @@ spiel_id,spiel,wettbewerb,anpfiff,erstellt,richtung,linie,wahrscheinlichkeit,mod
 558503,ACF Fiorentina – Cagliari Calcio,Serie A,2026-12-07T19:45:00Z,2026-11-29T16:57:50+00:00,Über,1.5,0.7728,MatchIQ-V3-Poisson,12,13,offen,,,
 564769,Sevilla FC – Málaga CF,Primera Division,2026-12-07T20:00:00Z,2026-11-29T16:57:50+00:00,Unter,3.5,0.7722,MatchIQ-V3-Poisson,12,11,offen,,,
 567367,FC Alverca – Moreirense FC,Primeira Liga,2026-12-07T20:15:00Z,2026-11-29T16:57:50+00:00,Über,1.5,0.7386,MatchIQ-V3-Poisson,9,10,offen,,,
-575414,Viking FK – Feyenoord Rotterdam,UEFA Champions League,2026-12-08T17:45:00Z,2026-12-01T02:11:02+00:00,Unter,4.5,0.7749,MatchIQ-V3-Poisson,5,5,offen,,,
-561990,Blackburn Rovers FC – Norwich City FC,Championship,2026-12-08T19:45:00Z,2026-12-01T02:11:02+00:00,Unter,3.5,0.646,MatchIQ-V3-Poisson,15,15,offen,,,
-561991,West Bromwich Albion FC – Cardiff City FC,Championship,2026-12-08T19:45:00Z,2026-12-01T02:11:02+00:00,Über,1.5,0.7674,MatchIQ-V3-Poisson,15,15,offen,,,
-561992,Wrexham AFC – Charlton Athletic FC,Championship,2026-12-08T19:45:00Z,2026-12-01T02:11:02+00:00,Über,1.5,0.7437,MatchIQ-V3-Poisson,15,15,offen,,,
-561993,Millwall FC – Sheffield United FC,Championship,2026-12-08T19:45:00Z,2026-12-01T02:11:02+00:00,Über,1.5,0.7641,MatchIQ-V3-Poisson,15,15,offen,,,
-561994,Swansea City AFC – Bolton Wanderers FC,Championship,2026-12-08T19:45:00Z,2026-12-01T02:11:02+00:00,Über,1.5,0.7863,MatchIQ-V3-Poisson,15,15,offen,,,
-561995,Queens Park Rangers FC – Wolverhampton Wanderers FC,Championship,2026-12-08T19:45:00Z,2026-12-01T02:11:02+00:00,Über,1.5,0.75,MatchIQ-V3-Poisson,15,15,offen,,,
-561989,West Ham United FC – Middlesbrough FC,Championship,2026-12-08T20:00:00Z,2026-12-01T02:11:02+00:00,Unter,3.5,0.6296,MatchIQ-V3-Poisson,15,15,offen,,,
-561996,Birmingham City FC – Watford FC,Championship,2026-12-08T20:00:00Z,2026-12-01T02:11:02+00:00,Über,1.5,0.7775,MatchIQ-V3-Poisson,15,15,offen,,,
-575417,FC Bayern München – SK Slavia Praha,UEFA Champions League,2026-12-08T20:00:00Z,2026-12-01T02:11:02+00:00,Unter,3.5,0.629,MatchIQ-V3-Poisson,5,5,offen,,,
-575419,AS Roma – Sporting Clube de Portugal,UEFA Champions League,2026-12-08T20:00:00Z,2026-12-01T02:11:02+00:00,Unter,3.5,0.6279,MatchIQ-V3-Poisson,5,5,offen,,,
-575420,Manchester United FC – RB Leipzig,UEFA Champions League,2026-12-08T20:00:00Z,2026-12-01T02:11:02+00:00,Unter,4.5,0.7539,MatchIQ-V3-Poisson,5,5,offen,,,
+575414,Viking FK – Feyenoord Rotterdam,UEFA Champions League,2026-12-08T17:45:00Z,2026-12-01T02:11:02+00:00,Unter,4.5,0.7749,MatchIQ-V3-Poisson,5,5,verloren,3:2,5,2026-12-09T04:48:57+00:00
+561990,Blackburn Rovers FC – Norwich City FC,Championship,2026-12-08T19:45:00Z,2026-12-01T02:11:02+00:00,Unter,3.5,0.646,MatchIQ-V3-Poisson,15,15,verloren,2:2,4,2026-12-09T04:48:57+00:00
+561991,West Bromwich Albion FC – Cardiff City FC,Championship,2026-12-08T19:45:00Z,2026-12-01T02:11:02+00:00,Über,1.5,0.7674,MatchIQ-V3-Poisson,15,15,gewonnen,1:1,2,2026-12-09T04:48:57+00:00
+561992,Wrexham AFC – Charlton Athletic FC,Championship,2026-12-08T19:45:00Z,2026-12-01T02:11:02+00:00,Über,1.5,0.7437,MatchIQ-V3-Poisson,15,15,gewonnen,2:0,2,2026-12-09T04:48:57+00:00
+561993,Millwall FC – Sheffield United FC,Championship,2026-12-08T19:45:00Z,2026-12-01T02:11:02+00:00,Über,1.5,0.7641,MatchIQ-V3-Poisson,15,15,gewonnen,2:2,4,2026-12-09T04:48:57+00:00
+561994,Swansea City AFC – Bolton Wanderers FC,Championship,2026-12-08T19:45:00Z,2026-12-01T02:11:02+00:00,Über,1.5,0.7863,MatchIQ-V3-Poisson,15,15,gewonnen,1:2,3,2026-12-09T04:48:57+00:00
+561995,Queens Park Rangers FC – Wolverhampton Wanderers FC,Championship,2026-12-08T19:45:00Z,2026-12-01T02:11:02+00:00,Über,1.5,0.75,MatchIQ-V3-Poisson,15,15,verloren,0:1,1,2026-12-09T04:48:57+00:00
+561989,West Ham United FC – Middlesbrough FC,Championship,2026-12-08T20:00:00Z,2026-12-01T02:11:02+00:00,Unter,3.5,0.6296,MatchIQ-V3-Poisson,15,15,gewonnen,0:2,2,2026-12-09T04:48:57+00:00
+561996,Birmingham City FC – Watford FC,Championship,2026-12-08T20:00:00Z,2026-12-01T02:11:02+00:00,Über,1.5,0.7775,MatchIQ-V3-Poisson,15,15,gewonnen,3:3,6,2026-12-09T04:48:57+00:00
+575417,FC Bayern München – SK Slavia Praha,UEFA Champions League,2026-12-08T20:00:00Z,2026-12-01T02:11:02+00:00,Unter,3.5,0.629,MatchIQ-V3-Poisson,5,5,verloren,3:5,8,2026-12-09T04:48:57+00:00
+575419,AS Roma – Sporting Clube de Portugal,UEFA Champions League,2026-12-08T20:00:00Z,2026-12-01T02:11:02+00:00,Unter,3.5,0.6279,MatchIQ-V3-Poisson,5,5,gewonnen,0:0,0,2026-12-09T04:48:57+00:00
+575420,Manchester United FC – RB Leipzig,UEFA Champions League,2026-12-08T20:00:00Z,2026-12-01T02:11:02+00:00,Unter,4.5,0.7539,MatchIQ-V3-Poisson,5,5,gewonnen,1:1,2,2026-12-09T04:48:57+00:00
 575423,ŠK Slovan Bratislava – FK Shakhtar Donetsk,UEFA Champions League,2026-12-09T17:45:00Z,2026-12-01T19:21:50+00:00,Über,1.5,0.7357,MatchIQ-V3-Poisson,5,5,offen,,,
 564698,Rayo Vallecano de Madrid – Athletic Club,Primera Division,2026-12-09T19:00:00Z,2026-12-01T19:21:50+00:00,Über,1.5,0.7813,MatchIQ-V3-Poisson,14,14,offen,,,
 561998,Preston North End FC – Portsmouth FC,Championship,2026-12-09T19:45:00Z,2026-12-01T19:21:50+00:00,Unter,3.5,0.7912,MatchIQ-V3-Poisson,15,15,offen,,,
