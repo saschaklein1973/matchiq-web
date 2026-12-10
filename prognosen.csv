@@ -385,3 +385,8 @@ spiel_id,spiel,wettbewerb,anpfiff,erstellt,richtung,linie,wahrscheinlichkeit,mod
 560684,Hull City AFC – Tottenham Hotspur FC,Premier League,2026-12-14T20:00:00Z,2026-12-06T21:53:50+00:00,Unter,3.5,0.7927,MatchIQ-V3-Poisson,13,13,offen,,,
 564778,RCD Espanyol de Barcelona – RC Celta de Vigo,Primera Division,2026-12-14T20:00:00Z,2026-12-06T21:53:50+00:00,Unter,2.5,0.6381,MatchIQ-V3-Poisson,14,15,offen,,,
 567381,Sport Lisboa e Benfica – Sporting Clube de Braga,Primeira Liga,2026-12-14T20:15:00Z,2026-12-06T21:53:50+00:00,Über,1.5,0.7513,MatchIQ-V3-Poisson,12,12,offen,,,
+558482,Frosinone Calcio – SS Lazio,Serie A,2026-12-18T17:30:00Z,2026-12-10T10:26:51+00:00,Unter,4.5,0.7615,MatchIQ-V3-Poisson,13,14,offen,,,
+558794,Telstar 1963 – Willem II Tilburg,Eredivisie,2026-12-18T19:00:00Z,2026-12-10T10:26:51+00:00,Über,2.5,0.688,MatchIQ-V3-Poisson,15,15,offen,,,
+565894,FC Bayern München – SV Werder Bremen,Bundesliga,2026-12-18T19:30:00Z,2026-12-10T10:26:51+00:00,Unter,4.5,0.7752,MatchIQ-V3-Poisson,11,12,offen,,,
+558486,US Lecce – FC Internazionale Milano,Serie A,2026-12-18T19:45:00Z,2026-12-10T10:26:51+00:00,Unter,4.5,0.7537,MatchIQ-V3-Poisson,14,15,offen,,,
+562021,West Bromwich Albion FC – Sheffield United FC,Championship,2026-12-18T20:00:00Z,2026-12-10T10:26:51+00:00,Über,1.5,0.7534,MatchIQ-V3-Poisson,15,15,offen,,,
