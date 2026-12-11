@@ -5261,7 +5261,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 10,
     "gast_spiele": 11,
-    "status": "offen"
+    "status": "gewonnen",
+    "ergebnis": "1:3",
+    "tore": 4,
+    "ausgewertet": "2026-12-11T23:34:30+00:00"
   },
   {
     "spiel_id": 558491,
@@ -5275,7 +5278,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 12,
     "gast_spiele": 12,
-    "status": "offen"
+    "status": "verloren",
+    "ergebnis": "2:3",
+    "tore": 5,
+    "ausgewertet": "2026-12-11T23:34:30+00:00"
   },
   {
     "spiel_id": 559602,
@@ -5289,7 +5295,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 10,
     "gast_spiele": 11,
-    "status": "offen"
+    "status": "gewonnen",
+    "ergebnis": "1:1",
+    "tore": 2,
+    "ausgewertet": "2026-12-11T23:34:30+00:00"
   },
   {
     "spiel_id": 562006,
@@ -5303,7 +5312,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 15,
     "gast_spiele": 15,
-    "status": "offen"
+    "status": "verloren",
+    "ergebnis": "1:0",
+    "tore": 1,
+    "ausgewertet": "2026-12-11T23:34:30+00:00"
   },
   {
     "spiel_id": 564783,
@@ -5317,7 +5329,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 14,
     "gast_spiele": 13,
-    "status": "offen"
+    "status": "verloren",
+    "ergebnis": "0:0",
+    "tore": 0,
+    "ausgewertet": "2026-12-11T23:34:30+00:00"
   },
   {
     "spiel_id": 567375,
@@ -5331,7 +5346,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 10,
     "gast_spiele": 11,
-    "status": "offen"
+    "status": "gewonnen",
+    "ergebnis": "1:1",
+    "tore": 2,
+    "ausgewertet": "2026-12-11T23:34:30+00:00"
   },
   {
     "spiel_id": 562003,
