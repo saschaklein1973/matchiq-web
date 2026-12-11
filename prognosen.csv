@@ -301,13 +301,13 @@ spiel_id,spiel,wettbewerb,anpfiff,erstellt,richtung,linie,wahrscheinlichkeit,mod
 575419,AS Roma – Sporting Clube de Portugal,UEFA Champions League,2026-12-08T20:00:00Z,2026-12-01T02:11:02+00:00,Unter,3.5,0.6279,MatchIQ-V3-Poisson,5,5,gewonnen,0:0,0,2026-12-09T04:48:57+00:00
 575420,Manchester United FC – RB Leipzig,UEFA Champions League,2026-12-08T20:00:00Z,2026-12-01T02:11:02+00:00,Unter,4.5,0.7539,MatchIQ-V3-Poisson,5,5,gewonnen,1:1,2,2026-12-09T04:48:57+00:00
 575423,ŠK Slovan Bratislava – FK Shakhtar Donetsk,UEFA Champions League,2026-12-09T17:45:00Z,2026-12-01T19:21:50+00:00,Über,1.5,0.7357,MatchIQ-V3-Poisson,5,5,gewonnen,0:3,3,2026-12-09T21:05:24+00:00
-564698,Rayo Vallecano de Madrid – Athletic Club,Primera Division,2026-12-09T19:00:00Z,2026-12-01T19:21:50+00:00,Über,1.5,0.7813,MatchIQ-V3-Poisson,14,14,offen,,,
-561998,Preston North End FC – Portsmouth FC,Championship,2026-12-09T19:45:00Z,2026-12-01T19:21:50+00:00,Unter,3.5,0.7912,MatchIQ-V3-Poisson,15,15,offen,,,
-561999,Lincoln City FC – Stoke City FC,Championship,2026-12-09T19:45:00Z,2026-12-01T19:21:50+00:00,Unter,3.5,0.7435,MatchIQ-V3-Poisson,15,15,offen,,,
-562000,Derby County FC – Bristol City FC,Championship,2026-12-09T19:45:00Z,2026-12-01T19:21:50+00:00,Unter,3.5,0.7353,MatchIQ-V3-Poisson,15,15,offen,,,
-561997,Southampton FC – Burnley FC,Championship,2026-12-09T20:00:00Z,2026-12-01T19:21:50+00:00,Unter,3.5,0.645,MatchIQ-V3-Poisson,15,15,offen,,,
-575290,PSV – Club Atlético de Madrid,UEFA Champions League,2026-12-09T20:00:00Z,2026-12-01T19:21:50+00:00,Unter,3.5,0.7387,MatchIQ-V3-Poisson,5,5,offen,,,
-575315,Racing Club de Lens – FK Bodø/Glimt,UEFA Champions League,2026-12-09T20:00:00Z,2026-12-01T19:21:50+00:00,Unter,4.5,0.7399,MatchIQ-V3-Poisson,5,5,offen,,,
+564698,Rayo Vallecano de Madrid – Athletic Club,Primera Division,2026-12-09T19:00:00Z,2026-12-01T19:21:50+00:00,Über,1.5,0.7813,MatchIQ-V3-Poisson,14,14,gewonnen,0:5,5,2026-12-11T05:53:54+00:00
+561998,Preston North End FC – Portsmouth FC,Championship,2026-12-09T19:45:00Z,2026-12-01T19:21:50+00:00,Unter,3.5,0.7912,MatchIQ-V3-Poisson,15,15,gewonnen,0:1,1,2026-12-11T05:53:54+00:00
+561999,Lincoln City FC – Stoke City FC,Championship,2026-12-09T19:45:00Z,2026-12-01T19:21:50+00:00,Unter,3.5,0.7435,MatchIQ-V3-Poisson,15,15,gewonnen,2:0,2,2026-12-11T05:53:54+00:00
+562000,Derby County FC – Bristol City FC,Championship,2026-12-09T19:45:00Z,2026-12-01T19:21:50+00:00,Unter,3.5,0.7353,MatchIQ-V3-Poisson,15,15,gewonnen,3:0,3,2026-12-11T05:53:54+00:00
+561997,Southampton FC – Burnley FC,Championship,2026-12-09T20:00:00Z,2026-12-01T19:21:50+00:00,Unter,3.5,0.645,MatchIQ-V3-Poisson,15,15,gewonnen,1:1,2,2026-12-11T05:53:54+00:00
+575290,PSV – Club Atlético de Madrid,UEFA Champions League,2026-12-09T20:00:00Z,2026-12-01T19:21:50+00:00,Unter,3.5,0.7387,MatchIQ-V3-Poisson,5,5,gewonnen,1:1,2,2026-12-11T05:53:54+00:00
+575315,Racing Club de Lens – FK Bodø/Glimt,UEFA Champions League,2026-12-09T20:00:00Z,2026-12-01T19:21:50+00:00,Unter,4.5,0.7399,MatchIQ-V3-Poisson,5,5,gewonnen,4:0,4,2026-12-11T05:53:54+00:00
 565888,Hamburger SV – FC Schalke 04,Bundesliga,2026-12-11T19:30:00Z,2026-12-03T18:13:09+00:00,Über,1.5,0.7759,MatchIQ-V3-Poisson,10,11,offen,,,
 558491,Udinese Calcio – Frosinone Calcio,Serie A,2026-12-11T19:45:00Z,2026-12-03T18:13:09+00:00,Unter,3.5,0.6379,MatchIQ-V3-Poisson,12,12,offen,,,
 559602,AJ Auxerre – Toulouse FC,Ligue 1,2026-12-11T19:45:00Z,2026-12-03T18:13:09+00:00,Über,1.5,0.759,MatchIQ-V3-Poisson,10,11,offen,,,
@@ -390,3 +390,36 @@ spiel_id,spiel,wettbewerb,anpfiff,erstellt,richtung,linie,wahrscheinlichkeit,mod
 565894,FC Bayern München – SV Werder Bremen,Bundesliga,2026-12-18T19:30:00Z,2026-12-10T10:26:51+00:00,Unter,4.5,0.7752,MatchIQ-V3-Poisson,11,12,offen,,,
 558486,US Lecce – FC Internazionale Milano,Serie A,2026-12-18T19:45:00Z,2026-12-10T10:26:51+00:00,Unter,4.5,0.7537,MatchIQ-V3-Poisson,14,15,offen,,,
 562021,West Bromwich Albion FC – Sheffield United FC,Championship,2026-12-18T20:00:00Z,2026-12-10T10:26:51+00:00,Über,1.5,0.7534,MatchIQ-V3-Poisson,15,15,offen,,,
+560695,Brentford FC – Newcastle United FC,Premier League,2026-12-19T12:30:00Z,2026-12-11T05:53:54+00:00,Über,1.5,0.7575,MatchIQ-V3-Poisson,14,14,offen,,,
+562014,Bristol City FC – Cardiff City FC,Championship,2026-12-19T12:30:00Z,2026-12-11T05:53:54+00:00,Über,1.5,0.7802,MatchIQ-V3-Poisson,15,15,offen,,,
+562016,Millwall FC – Charlton Athletic FC,Championship,2026-12-19T12:30:00Z,2026-12-11T05:53:54+00:00,Über,1.5,0.7561,MatchIQ-V3-Poisson,15,15,offen,,,
+562022,Birmingham City FC – West Ham United FC,Championship,2026-12-19T12:30:00Z,2026-12-11T05:53:54+00:00,Unter,4.5,0.7848,MatchIQ-V3-Poisson,15,15,offen,,,
+562023,Swansea City AFC – Preston North End FC,Championship,2026-12-19T12:30:00Z,2026-12-11T05:53:54+00:00,Über,1.5,0.782,MatchIQ-V3-Poisson,15,15,offen,,,
+562024,Watford FC – Bolton Wanderers FC,Championship,2026-12-19T12:30:00Z,2026-12-11T05:53:54+00:00,Über,1.5,0.7813,MatchIQ-V3-Poisson,15,15,offen,,,
+564797,Sevilla FC – Real Racing Club de Santander,Primera Division,2026-12-19T13:00:00Z,2026-12-11T05:53:54+00:00,Unter,4.5,0.7619,MatchIQ-V3-Poisson,14,14,offen,,,
+558480,US Sassuolo Calcio – Parma Calcio 1913,Serie A,2026-12-19T14:00:00Z,2026-12-11T05:53:54+00:00,Über,1.5,0.7925,MatchIQ-V3-Poisson,13,14,offen,,,
+565895,SV 07 Elversberg – Hamburger SV,Bundesliga,2026-12-19T14:30:00Z,2026-12-11T05:53:54+00:00,Unter,4.5,0.7466,MatchIQ-V3-Poisson,11,11,offen,,,
+565896,Bayer 04 Leverkusen – Eintracht Frankfurt,Bundesliga,2026-12-19T14:30:00Z,2026-12-11T05:53:54+00:00,Unter,4.5,0.7505,MatchIQ-V3-Poisson,10,11,offen,,,
+565899,1. FSV Mainz 05 – 1. FC Köln,Bundesliga,2026-12-19T14:30:00Z,2026-12-11T05:53:54+00:00,Unter,4.5,0.7895,MatchIQ-V3-Poisson,11,11,offen,,,
+565901,FC Augsburg – SC Paderborn 07,Bundesliga,2026-12-19T14:30:00Z,2026-12-11T05:53:54+00:00,Unter,3.5,0.6327,MatchIQ-V3-Poisson,12,11,offen,,,
+560692,Leeds United FC – Fulham FC,Premier League,2026-12-19T15:00:00Z,2026-12-11T05:53:54+00:00,Unter,3.5,0.78,MatchIQ-V3-Poisson,14,15,offen,,,
+560696,Manchester City FC – Hull City AFC,Premier League,2026-12-19T15:00:00Z,2026-12-11T05:53:54+00:00,Über,1.5,0.7703,MatchIQ-V3-Poisson,15,13,offen,,,
+560698,AFC Bournemouth – Coventry City FC,Premier League,2026-12-19T15:00:00Z,2026-12-11T05:53:54+00:00,Über,1.5,0.7558,MatchIQ-V3-Poisson,13,13,offen,,,
+562013,Middlesbrough FC – Portsmouth FC,Championship,2026-12-19T15:00:00Z,2026-12-11T05:53:54+00:00,Unter,3.5,0.7599,MatchIQ-V3-Poisson,15,15,offen,,,
+562015,Norwich City FC – Wolverhampton Wanderers FC,Championship,2026-12-19T15:00:00Z,2026-12-11T05:53:54+00:00,Über,1.5,0.7397,MatchIQ-V3-Poisson,15,15,offen,,,
+562017,Burnley FC – Stoke City FC,Championship,2026-12-19T15:00:00Z,2026-12-11T05:53:54+00:00,Unter,3.5,0.7355,MatchIQ-V3-Poisson,15,15,offen,,,
+562018,Derby County FC – Lincoln City FC,Championship,2026-12-19T15:00:00Z,2026-12-11T05:53:54+00:00,Über,1.5,0.7436,MatchIQ-V3-Poisson,15,15,offen,,,
+562019,Wrexham AFC – Queens Park Rangers FC,Championship,2026-12-19T15:00:00Z,2026-12-11T05:53:54+00:00,Unter,3.5,0.7626,MatchIQ-V3-Poisson,15,15,offen,,,
+562020,Southampton FC – Blackburn Rovers FC,Championship,2026-12-19T15:00:00Z,2026-12-11T05:53:54+00:00,Über,1.5,0.7705,MatchIQ-V3-Poisson,15,15,offen,,,
+564791,Valencia CF – RCD Espanyol de Barcelona,Primera Division,2026-12-19T15:15:00Z,2026-12-11T05:53:54+00:00,Unter,3.5,0.7906,MatchIQ-V3-Poisson,15,14,offen,,,
+558800,SBV Excelsior – AZ,Eredivisie,2026-12-19T15:30:00Z,2026-12-11T05:53:54+00:00,Unter,4.5,0.7926,MatchIQ-V3-Poisson,12,13,offen,,,
+558479,AC Milan – Como 1907,Serie A,2026-12-19T17:00:00Z,2026-12-11T05:53:54+00:00,Über,1.5,0.7907,MatchIQ-V3-Poisson,14,14,offen,,,
+560700,Liverpool FC – Tottenham Hotspur FC,Premier League,2026-12-19T17:30:00Z,2026-12-11T05:53:54+00:00,Unter,3.5,0.7988,MatchIQ-V3-Poisson,14,14,offen,,,
+564792,CA Osasuna – Villarreal CF,Primera Division,2026-12-19T17:30:00Z,2026-12-11T05:53:54+00:00,Unter,3.5,0.7371,MatchIQ-V3-Poisson,15,15,offen,,,
+565898,RB Leipzig – Borussia Dortmund,Bundesliga,2026-12-19T17:30:00Z,2026-12-11T05:53:54+00:00,Unter,4.5,0.7779,MatchIQ-V3-Poisson,11,11,offen,,,
+558793,Fortuna Sittard – Sparta Rotterdam,Eredivisie,2026-12-19T17:45:00Z,2026-12-11T05:53:54+00:00,Unter,4.5,0.7542,MatchIQ-V3-Poisson,14,13,offen,,,
+567388,FC Alverca – Gil Vicente FC,Primeira Liga,2026-12-19T18:00:00Z,2026-12-11T05:53:54+00:00,Unter,3.5,0.7459,MatchIQ-V3-Poisson,11,12,offen,,,
+558481,AS Roma – Juventus FC,Serie A,2026-12-19T19:45:00Z,2026-12-11T05:53:54+00:00,Unter,4.5,0.7967,MatchIQ-V3-Poisson,15,13,offen,,,
+558799,FC Utrecht – SC Heerenveen,Eredivisie,2026-12-19T20:00:00Z,2026-12-11T05:53:54+00:00,Über,2.5,0.6995,MatchIQ-V3-Poisson,12,14,offen,,,
+564793,FC Barcelona – Real Sociedad de Fútbol,Primera Division,2026-12-19T20:00:00Z,2026-12-11T05:53:54+00:00,Über,2.5,0.7402,MatchIQ-V3-Poisson,15,15,offen,,,
+567391,FC Arouca – Casa Pia AC,Primeira Liga,2026-12-19T20:30:00Z,2026-12-11T05:53:54+00:00,Unter,3.5,0.7941,MatchIQ-V3-Poisson,12,13,offen,,,
