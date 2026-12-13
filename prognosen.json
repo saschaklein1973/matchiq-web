@@ -7313,5 +7313,61 @@
     "heim_spiele": 13,
     "gast_spiele": 13,
     "status": "offen"
+  },
+  {
+    "spiel_id": 567383,
+    "spiel": "Rio Ave FC – Sport Lisboa e Benfica",
+    "wettbewerb": "Primeira Liga",
+    "anpfiff": "2026-12-21T18:45:00Z",
+    "erstellt": "2026-12-13T23:49:59+00:00",
+    "richtung": "Unter",
+    "linie": 4.5,
+    "wahrscheinlichkeit": 0.7746,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 13,
+    "gast_spiele": 12,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 560701,
+    "spiel": "Chelsea FC – Aston Villa FC",
+    "wettbewerb": "Premier League",
+    "anpfiff": "2026-12-21T20:00:00Z",
+    "erstellt": "2026-12-13T23:49:59+00:00",
+    "richtung": "Unter",
+    "linie": 4.5,
+    "wahrscheinlichkeit": 0.7576,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 15,
+    "gast_spiele": 15,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 564788,
+    "spiel": "Athletic Club – Real Betis Balompié",
+    "wettbewerb": "Primera Division",
+    "anpfiff": "2026-12-21T20:00:00Z",
+    "erstellt": "2026-12-13T23:49:59+00:00",
+    "richtung": "Über",
+    "linie": 1.5,
+    "wahrscheinlichkeit": 0.7613,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 15,
+    "gast_spiele": 15,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 567387,
+    "spiel": "FC Famalicão – FC Porto",
+    "wettbewerb": "Primeira Liga",
+    "anpfiff": "2026-12-21T20:45:00Z",
+    "erstellt": "2026-12-13T23:49:59+00:00",
+    "richtung": "Über",
+    "linie": 1.5,
+    "wahrscheinlichkeit": 0.7621,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 13,
+    "gast_spiele": 11,
+    "status": "offen"
   }
 ]

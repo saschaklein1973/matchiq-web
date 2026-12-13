@@ -448,3 +448,7 @@ spiel_id,spiel,wettbewerb,anpfiff,erstellt,richtung,linie,wahrscheinlichkeit,mod
 558483,Atalanta BC – SSC Napoli,Serie A,2026-12-20T19:45:00Z,2026-12-13T06:27:04+00:00,Über,1.5,0.7955,MatchIQ-V3-Poisson,14,15,offen,,,
 564796,RC Deportivo La Coruña – Real Madrid CF,Primera Division,2026-12-20T20:00:00Z,2026-12-13T06:27:04+00:00,Über,1.5,0.7773,MatchIQ-V3-Poisson,15,15,offen,,,
 567389,CD Santa Clara – Vitória SC,Primeira Liga,2026-12-20T20:30:00Z,2026-12-13T06:27:04+00:00,Unter,3.5,0.7806,MatchIQ-V3-Poisson,13,13,offen,,,
+567383,Rio Ave FC – Sport Lisboa e Benfica,Primeira Liga,2026-12-21T18:45:00Z,2026-12-13T23:49:59+00:00,Unter,4.5,0.7746,MatchIQ-V3-Poisson,13,12,offen,,,
+560701,Chelsea FC – Aston Villa FC,Premier League,2026-12-21T20:00:00Z,2026-12-13T23:49:59+00:00,Unter,4.5,0.7576,MatchIQ-V3-Poisson,15,15,offen,,,
+564788,Athletic Club – Real Betis Balompié,Primera Division,2026-12-21T20:00:00Z,2026-12-13T23:49:59+00:00,Über,1.5,0.7613,MatchIQ-V3-Poisson,15,15,offen,,,
+567387,FC Famalicão – FC Porto,Primeira Liga,2026-12-21T20:45:00Z,2026-12-13T23:49:59+00:00,Über,1.5,0.7621,MatchIQ-V3-Poisson,13,11,offen,,,
