@@ -5363,7 +5363,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 15,
     "gast_spiele": 15,
-    "status": "offen"
+    "status": "gewonnen",
+    "ergebnis": "1:3",
+    "tore": 4,
+    "ausgewertet": "2026-12-13T06:27:04+00:00"
   },
   {
     "spiel_id": 562004,
@@ -5377,7 +5380,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 15,
     "gast_spiele": 15,
-    "status": "offen"
+    "status": "gewonnen",
+    "ergebnis": "3:2",
+    "tore": 5,
+    "ausgewertet": "2026-12-13T06:27:04+00:00"
   },
   {
     "spiel_id": 562005,
@@ -5391,7 +5397,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 15,
     "gast_spiele": 15,
-    "status": "offen"
+    "status": "gewonnen",
+    "ergebnis": "1:0",
+    "tore": 1,
+    "ausgewertet": "2026-12-13T06:27:04+00:00"
   },
   {
     "spiel_id": 564782,
@@ -5405,7 +5414,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 14,
     "gast_spiele": 14,
-    "status": "offen"
+    "status": "gewonnen",
+    "ergebnis": "3:3",
+    "tore": 6,
+    "ausgewertet": "2026-12-13T06:27:04+00:00"
   },
   {
     "spiel_id": 558494,
@@ -5419,7 +5431,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 14,
     "gast_spiele": 13,
-    "status": "offen"
+    "status": "gewonnen",
+    "ergebnis": "0:0",
+    "tore": 0,
+    "ausgewertet": "2026-12-13T06:27:04+00:00"
   },
   {
     "spiel_id": 565884,
@@ -5433,7 +5448,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 10,
     "gast_spiele": 10,
-    "status": "offen"
+    "status": "verloren",
+    "ergebnis": "1:4",
+    "tore": 5,
+    "ausgewertet": "2026-12-13T06:27:04+00:00"
   },
   {
     "spiel_id": 565886,
@@ -5447,7 +5465,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 11,
     "gast_spiele": 9,
-    "status": "offen"
+    "status": "gewonnen",
+    "ergebnis": "2:1",
+    "tore": 3,
+    "ausgewertet": "2026-12-13T06:27:04+00:00"
   },
   {
     "spiel_id": 565887,
@@ -5461,7 +5482,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 10,
     "gast_spiele": 11,
-    "status": "offen"
+    "status": "verloren",
+    "ergebnis": "4:2",
+    "tore": 6,
+    "ausgewertet": "2026-12-13T06:27:04+00:00"
   },
   {
     "spiel_id": 565890,
@@ -5475,7 +5499,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 10,
     "gast_spiele": 10,
-    "status": "offen"
+    "status": "verloren",
+    "ergebnis": "4:1",
+    "tore": 5,
+    "ausgewertet": "2026-12-13T06:27:04+00:00"
   },
   {
     "spiel_id": 560686,
@@ -5489,7 +5516,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 13,
     "gast_spiele": 13,
-    "status": "offen"
+    "status": "gewonnen",
+    "ergebnis": "0:3",
+    "tore": 3,
+    "ausgewertet": "2026-12-13T06:27:04+00:00"
   },
   {
     "spiel_id": 560690,
@@ -5503,7 +5533,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 13,
     "gast_spiele": 13,
-    "status": "offen"
+    "status": "gewonnen",
+    "ergebnis": "0:0",
+    "tore": 0,
+    "ausgewertet": "2026-12-13T06:27:04+00:00"
   },
   {
     "spiel_id": 560691,
@@ -5517,7 +5550,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 13,
     "gast_spiele": 13,
-    "status": "offen"
+    "status": "gewonnen",
+    "ergebnis": "0:2",
+    "tore": 2,
+    "ausgewertet": "2026-12-13T06:27:04+00:00"
   },
   {
     "spiel_id": 562001,
@@ -5531,7 +5567,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 15,
     "gast_spiele": 15,
-    "status": "offen"
+    "status": "gewonnen",
+    "ergebnis": "1:1",
+    "tore": 2,
+    "ausgewertet": "2026-12-13T06:27:04+00:00"
   },
   {
     "spiel_id": 562002,
@@ -5545,7 +5584,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 15,
     "gast_spiele": 15,
-    "status": "offen"
+    "status": "gewonnen",
+    "ergebnis": "2:0",
+    "tore": 2,
+    "ausgewertet": "2026-12-13T06:27:04+00:00"
   },
   {
     "spiel_id": 562008,
@@ -5559,7 +5601,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 15,
     "gast_spiele": 15,
-    "status": "offen"
+    "status": "verloren",
+    "ergebnis": "0:1",
+    "tore": 1,
+    "ausgewertet": "2026-12-13T06:27:04+00:00"
   },
   {
     "spiel_id": 562009,
@@ -5573,7 +5618,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 15,
     "gast_spiele": 15,
-    "status": "offen"
+    "status": "gewonnen",
+    "ergebnis": "0:1",
+    "tore": 1,
+    "ausgewertet": "2026-12-13T06:27:04+00:00"
   },
   {
     "spiel_id": 562010,
@@ -5587,7 +5635,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 15,
     "gast_spiele": 15,
-    "status": "offen"
+    "status": "gewonnen",
+    "ergebnis": "3:0",
+    "tore": 3,
+    "ausgewertet": "2026-12-13T06:27:04+00:00"
   },
   {
     "spiel_id": 562011,
@@ -5601,7 +5652,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 15,
     "gast_spiele": 15,
-    "status": "offen"
+    "status": "gewonnen",
+    "ergebnis": "1:1",
+    "tore": 2,
+    "ausgewertet": "2026-12-13T06:27:04+00:00"
   },
   {
     "spiel_id": 562012,
@@ -5615,7 +5669,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 15,
     "gast_spiele": 15,
-    "status": "offen"
+    "status": "verloren",
+    "ergebnis": "4:1",
+    "tore": 5,
+    "ausgewertet": "2026-12-13T06:27:04+00:00"
   },
   {
     "spiel_id": 564784,
@@ -5629,7 +5686,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 15,
     "gast_spiele": 14,
-    "status": "offen"
+    "status": "gewonnen",
+    "ergebnis": "2:0",
+    "tore": 2,
+    "ausgewertet": "2026-12-13T06:27:04+00:00"
   },
   {
     "spiel_id": 558804,
@@ -5643,7 +5703,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 11,
     "gast_spiele": 13,
-    "status": "offen"
+    "status": "verloren",
+    "ergebnis": "1:0",
+    "tore": 1,
+    "ausgewertet": "2026-12-13T06:27:04+00:00"
   },
   {
     "spiel_id": 567380,
@@ -5657,7 +5720,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 11,
     "gast_spiele": 11,
-    "status": "offen"
+    "status": "gewonnen",
+    "ergebnis": "2:0",
+    "tore": 2,
+    "ausgewertet": "2026-12-13T06:27:04+00:00"
   },
   {
     "spiel_id": 559596,
@@ -5671,7 +5737,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 12,
     "gast_spiele": 11,
-    "status": "offen"
+    "status": "gewonnen",
+    "ergebnis": "2:0",
+    "tore": 2,
+    "ausgewertet": "2026-12-13T06:27:04+00:00"
   },
   {
     "spiel_id": 558492,
@@ -5685,7 +5754,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 13,
     "gast_spiele": 12,
-    "status": "offen"
+    "status": "verloren",
+    "ergebnis": "0:1",
+    "tore": 1,
+    "ausgewertet": "2026-12-13T06:27:04+00:00"
   },
   {
     "spiel_id": 560689,
@@ -5699,7 +5771,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 14,
     "gast_spiele": 13,
-    "status": "offen"
+    "status": "verloren",
+    "ergebnis": "3:3",
+    "tore": 6,
+    "ausgewertet": "2026-12-13T06:27:04+00:00"
   },
   {
     "spiel_id": 564779,
@@ -5713,7 +5788,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 12,
     "gast_spiele": 15,
-    "status": "offen"
+    "status": "verloren",
+    "ergebnis": "0:6",
+    "tore": 6,
+    "ausgewertet": "2026-12-13T06:27:04+00:00"
   },
   {
     "spiel_id": 565892,
@@ -5727,7 +5805,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 9,
     "gast_spiele": 10,
-    "status": "offen"
+    "status": "gewonnen",
+    "ergebnis": "2:2",
+    "tore": 4,
+    "ausgewertet": "2026-12-13T06:27:04+00:00"
   },
   {
     "spiel_id": 558809,
@@ -5741,7 +5822,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 13,
     "gast_spiele": 11,
-    "status": "offen"
+    "status": "gewonnen",
+    "ergebnis": "3:0",
+    "tore": 3,
+    "ausgewertet": "2026-12-13T06:27:04+00:00"
   },
   {
     "spiel_id": 567374,
@@ -5755,7 +5839,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 10,
     "gast_spiele": 11,
-    "status": "offen"
+    "status": "gewonnen",
+    "ergebnis": "1:2",
+    "tore": 3,
+    "ausgewertet": "2026-12-13T06:27:04+00:00"
   },
   {
     "spiel_id": 558490,
@@ -6874,6 +6961,356 @@
     "wahrscheinlichkeit": 0.7941,
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 12,
+    "gast_spiele": 13,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 558798,
+    "spiel": "NEC – ADO Den Haag",
+    "wettbewerb": "Eredivisie",
+    "anpfiff": "2026-12-20T11:15:00Z",
+    "erstellt": "2026-12-13T06:27:04+00:00",
+    "richtung": "Unter",
+    "linie": 3.5,
+    "wahrscheinlichkeit": 0.6355,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 12,
+    "gast_spiele": 14,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 558484,
+    "spiel": "ACF Fiorentina – Bologna FC 1909",
+    "wettbewerb": "Serie A",
+    "anpfiff": "2026-12-20T11:30:00Z",
+    "erstellt": "2026-12-13T06:27:04+00:00",
+    "richtung": "Über",
+    "linie": 1.5,
+    "wahrscheinlichkeit": 0.7709,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 13,
+    "gast_spiele": 15,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 564795,
+    "spiel": "Rayo Vallecano de Madrid – Málaga CF",
+    "wettbewerb": "Primera Division",
+    "anpfiff": "2026-12-20T13:00:00Z",
+    "erstellt": "2026-12-13T06:27:04+00:00",
+    "richtung": "Über",
+    "linie": 1.5,
+    "wahrscheinlichkeit": 0.7928,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 15,
+    "gast_spiele": 14,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 558792,
+    "spiel": "SC Cambuur-Leeuwarden – FC Groningen",
+    "wettbewerb": "Eredivisie",
+    "anpfiff": "2026-12-20T13:30:00Z",
+    "erstellt": "2026-12-13T06:27:04+00:00",
+    "richtung": "Über",
+    "linie": 2.5,
+    "wahrscheinlichkeit": 0.7403,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 14,
+    "gast_spiele": 12,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 558797,
+    "spiel": "Feyenoord Rotterdam – FC Twente '65",
+    "wettbewerb": "Eredivisie",
+    "anpfiff": "2026-12-20T13:30:00Z",
+    "erstellt": "2026-12-13T06:27:04+00:00",
+    "richtung": "Über",
+    "linie": 2.5,
+    "wahrscheinlichkeit": 0.6676,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 14,
+    "gast_spiele": 13,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 558487,
+    "spiel": "Torino FC – Cagliari Calcio",
+    "wettbewerb": "Serie A",
+    "anpfiff": "2026-12-20T14:00:00Z",
+    "erstellt": "2026-12-13T06:27:04+00:00",
+    "richtung": "Über",
+    "linie": 1.5,
+    "wahrscheinlichkeit": 0.7649,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 14,
+    "gast_spiele": 15,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 558488,
+    "spiel": "Venezia FC – AC Monza",
+    "wettbewerb": "Serie A",
+    "anpfiff": "2026-12-20T14:00:00Z",
+    "erstellt": "2026-12-13T06:27:04+00:00",
+    "richtung": "Über",
+    "linie": 1.5,
+    "wahrscheinlichkeit": 0.7921,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 15,
+    "gast_spiele": 12,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 560693,
+    "spiel": "Brighton & Hove Albion FC – Ipswich Town FC",
+    "wettbewerb": "Premier League",
+    "anpfiff": "2026-12-20T14:00:00Z",
+    "erstellt": "2026-12-13T06:27:04+00:00",
+    "richtung": "Über",
+    "linie": 1.5,
+    "wahrscheinlichkeit": 0.7861,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 14,
+    "gast_spiele": 15,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 560694,
+    "spiel": "Nottingham Forest FC – Everton FC",
+    "wettbewerb": "Premier League",
+    "anpfiff": "2026-12-20T14:00:00Z",
+    "erstellt": "2026-12-13T06:27:04+00:00",
+    "richtung": "Unter",
+    "linie": 3.5,
+    "wahrscheinlichkeit": 0.7877,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 13,
+    "gast_spiele": 14,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 560697,
+    "spiel": "Sunderland AFC – Crystal Palace FC",
+    "wettbewerb": "Premier League",
+    "anpfiff": "2026-12-20T14:00:00Z",
+    "erstellt": "2026-12-13T06:27:04+00:00",
+    "richtung": "Über",
+    "linie": 1.5,
+    "wahrscheinlichkeit": 0.7558,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 14,
+    "gast_spiele": 14,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 565897,
+    "spiel": "SC Freiburg – VfB Stuttgart",
+    "wettbewerb": "Bundesliga",
+    "anpfiff": "2026-12-20T14:30:00Z",
+    "erstellt": "2026-12-13T06:27:04+00:00",
+    "richtung": "Unter",
+    "linie": 4.5,
+    "wahrscheinlichkeit": 0.785,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 11,
+    "gast_spiele": 13,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 564794,
+    "spiel": "RC Celta de Vigo – Club Atlético de Madrid",
+    "wettbewerb": "Primera Division",
+    "anpfiff": "2026-12-20T15:15:00Z",
+    "erstellt": "2026-12-13T06:27:04+00:00",
+    "richtung": "Über",
+    "linie": 1.5,
+    "wahrscheinlichkeit": 0.752,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 15,
+    "gast_spiele": 15,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 567390,
+    "spiel": "CD Nacional – Moreirense FC",
+    "wettbewerb": "Primeira Liga",
+    "anpfiff": "2026-12-20T15:30:00Z",
+    "erstellt": "2026-12-13T06:27:04+00:00",
+    "richtung": "Über",
+    "linie": 1.5,
+    "wahrscheinlichkeit": 0.777,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 13,
+    "gast_spiele": 12,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 558796,
+    "spiel": "Go Ahead Eagles – AFC Ajax",
+    "wettbewerb": "Eredivisie",
+    "anpfiff": "2026-12-20T15:45:00Z",
+    "erstellt": "2026-12-13T06:27:04+00:00",
+    "richtung": "Unter",
+    "linie": 4.5,
+    "wahrscheinlichkeit": 0.7592,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 13,
+    "gast_spiele": 13,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 560699,
+    "spiel": "Arsenal FC – Manchester United FC",
+    "wettbewerb": "Premier League",
+    "anpfiff": "2026-12-20T16:30:00Z",
+    "erstellt": "2026-12-13T06:27:04+00:00",
+    "richtung": "Über",
+    "linie": 1.5,
+    "wahrscheinlichkeit": 0.7772,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 14,
+    "gast_spiele": 14,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 565900,
+    "spiel": "1. FC Union Berlin – TSG 1899 Hoffenheim",
+    "wettbewerb": "Bundesliga",
+    "anpfiff": "2026-12-20T16:30:00Z",
+    "erstellt": "2026-12-13T06:27:04+00:00",
+    "richtung": "Über",
+    "linie": 1.5,
+    "wahrscheinlichkeit": 0.7561,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 11,
+    "gast_spiele": 10,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 558485,
+    "spiel": "Genoa CFC – Udinese Calcio",
+    "wettbewerb": "Serie A",
+    "anpfiff": "2026-12-20T17:00:00Z",
+    "erstellt": "2026-12-13T06:27:04+00:00",
+    "richtung": "Über",
+    "linie": 1.5,
+    "wahrscheinlichkeit": 0.7674,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 15,
+    "gast_spiele": 14,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 564789,
+    "spiel": "Getafe CF – Levante UD",
+    "wettbewerb": "Primera Division",
+    "anpfiff": "2026-12-20T17:30:00Z",
+    "erstellt": "2026-12-13T06:27:04+00:00",
+    "richtung": "Unter",
+    "linie": 3.5,
+    "wahrscheinlichkeit": 0.767,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 15,
+    "gast_spiele": 15,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 564790,
+    "spiel": "Deportivo Alavés – Elche CF",
+    "wettbewerb": "Primera Division",
+    "anpfiff": "2026-12-20T17:30:00Z",
+    "erstellt": "2026-12-13T06:27:04+00:00",
+    "richtung": "Über",
+    "linie": 1.5,
+    "wahrscheinlichkeit": 0.7642,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 15,
+    "gast_spiele": 15,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 567386,
+    "spiel": "CF Estrela da Amadora – CS Marítimo",
+    "wettbewerb": "Primeira Liga",
+    "anpfiff": "2026-12-20T18:00:00Z",
+    "erstellt": "2026-12-13T06:27:04+00:00",
+    "richtung": "Unter",
+    "linie": 3.5,
+    "wahrscheinlichkeit": 0.6304,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 13,
+    "gast_spiele": 12,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 565893,
+    "spiel": "FC Schalke 04 – Borussia Mönchengladbach",
+    "wettbewerb": "Bundesliga",
+    "anpfiff": "2026-12-20T18:30:00Z",
+    "erstellt": "2026-12-13T06:27:04+00:00",
+    "richtung": "Über",
+    "linie": 1.5,
+    "wahrscheinlichkeit": 0.779,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 13,
+    "gast_spiele": 11,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 558795,
+    "spiel": "PSV – PEC Zwolle",
+    "wettbewerb": "Eredivisie",
+    "anpfiff": "2026-12-20T19:00:00Z",
+    "erstellt": "2026-12-13T06:27:04+00:00",
+    "richtung": "Unter",
+    "linie": 4.5,
+    "wahrscheinlichkeit": 0.7654,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 15,
+    "gast_spiele": 11,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 558483,
+    "spiel": "Atalanta BC – SSC Napoli",
+    "wettbewerb": "Serie A",
+    "anpfiff": "2026-12-20T19:45:00Z",
+    "erstellt": "2026-12-13T06:27:04+00:00",
+    "richtung": "Über",
+    "linie": 1.5,
+    "wahrscheinlichkeit": 0.7955,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 14,
+    "gast_spiele": 15,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 564796,
+    "spiel": "RC Deportivo La Coruña – Real Madrid CF",
+    "wettbewerb": "Primera Division",
+    "anpfiff": "2026-12-20T20:00:00Z",
+    "erstellt": "2026-12-13T06:27:04+00:00",
+    "richtung": "Über",
+    "linie": 1.5,
+    "wahrscheinlichkeit": 0.7773,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 15,
+    "gast_spiele": 15,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 567389,
+    "spiel": "CD Santa Clara – Vitória SC",
+    "wettbewerb": "Primeira Liga",
+    "anpfiff": "2026-12-20T20:30:00Z",
+    "erstellt": "2026-12-13T06:27:04+00:00",
+    "richtung": "Unter",
+    "linie": 3.5,
+    "wahrscheinlichkeit": 0.7806,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 13,
     "gast_spiele": 13,
     "status": "offen"
   }
