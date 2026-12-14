@@ -343,14 +343,14 @@ spiel_id,spiel,wettbewerb,anpfiff,erstellt,richtung,linie,wahrscheinlichkeit,mod
 565892,Borussia Mönchengladbach – Eintracht Frankfurt,Bundesliga,2026-12-12T17:30:00Z,2026-12-04T09:42:52+00:00,Unter,4.5,0.7605,MatchIQ-V3-Poisson,9,10,gewonnen,2:2,4,2026-12-13T06:27:04+00:00
 558809,SC Heerenveen – Go Ahead Eagles,Eredivisie,2026-12-12T17:45:00Z,2026-12-04T09:42:52+00:00,Unter,4.5,0.7928,MatchIQ-V3-Poisson,13,11,gewonnen,3:0,3,2026-12-13T06:27:04+00:00
 567374,CS Marítimo – Rio Ave FC,Primeira Liga,2026-12-12T18:00:00Z,2026-12-04T09:42:52+00:00,Über,1.5,0.75,MatchIQ-V3-Poisson,10,11,gewonnen,1:2,3,2026-12-13T06:27:04+00:00
-558490,Como 1907 – Bologna FC 1909,Serie A,2026-12-12T19:45:00Z,2026-12-04T09:42:52+00:00,Unter,3.5,0.752,MatchIQ-V3-Poisson,13,14,offen,,,
-559595,OGC Nice – Racing Club de Lens,Ligue 1,2026-12-12T19:45:00Z,2026-12-04T09:42:52+00:00,Unter,4.5,0.7854,MatchIQ-V3-Poisson,11,10,offen,,,
-559597,Angers SCO – RC Strasbourg Alsace,Ligue 1,2026-12-12T19:45:00Z,2026-12-04T09:42:52+00:00,Unter,4.5,0.7981,MatchIQ-V3-Poisson,10,11,offen,,,
-559598,Stade Brestois 29 – ES Troyes AC,Ligue 1,2026-12-12T19:45:00Z,2026-12-04T09:42:52+00:00,Über,1.5,0.7358,MatchIQ-V3-Poisson,11,11,offen,,,
-559599,Le Havre AC – Le Mans FC,Ligue 1,2026-12-12T19:45:00Z,2026-12-04T09:42:52+00:00,Über,1.5,0.7948,MatchIQ-V3-Poisson,10,12,offen,,,
-558802,PEC Zwolle – SBV Excelsior,Eredivisie,2026-12-12T20:00:00Z,2026-12-04T09:42:52+00:00,Unter,3.5,0.6454,MatchIQ-V3-Poisson,10,12,offen,,,
-564785,Real Betis Balompié – Real Racing Club de Santander,Primera Division,2026-12-12T20:00:00Z,2026-12-04T09:42:52+00:00,Unter,4.5,0.7745,MatchIQ-V3-Poisson,14,13,offen,,,
-567376,Gil Vicente FC – Sporting Clube de Portugal,Primeira Liga,2026-12-12T20:30:00Z,2026-12-04T09:42:52+00:00,Unter,3.5,0.7447,MatchIQ-V3-Poisson,11,12,offen,,,
+558490,Como 1907 – Bologna FC 1909,Serie A,2026-12-12T19:45:00Z,2026-12-04T09:42:52+00:00,Unter,3.5,0.752,MatchIQ-V3-Poisson,13,14,gewonnen,2:1,3,2026-12-14T14:11:37+00:00
+559595,OGC Nice – Racing Club de Lens,Ligue 1,2026-12-12T19:45:00Z,2026-12-04T09:42:52+00:00,Unter,4.5,0.7854,MatchIQ-V3-Poisson,11,10,gewonnen,1:2,3,2026-12-14T14:11:37+00:00
+559597,Angers SCO – RC Strasbourg Alsace,Ligue 1,2026-12-12T19:45:00Z,2026-12-04T09:42:52+00:00,Unter,4.5,0.7981,MatchIQ-V3-Poisson,10,11,gewonnen,1:0,1,2026-12-14T14:11:37+00:00
+559598,Stade Brestois 29 – ES Troyes AC,Ligue 1,2026-12-12T19:45:00Z,2026-12-04T09:42:52+00:00,Über,1.5,0.7358,MatchIQ-V3-Poisson,11,11,verloren,0:1,1,2026-12-14T14:11:37+00:00
+559599,Le Havre AC – Le Mans FC,Ligue 1,2026-12-12T19:45:00Z,2026-12-04T09:42:52+00:00,Über,1.5,0.7948,MatchIQ-V3-Poisson,10,12,gewonnen,2:0,2,2026-12-14T14:11:37+00:00
+558802,PEC Zwolle – SBV Excelsior,Eredivisie,2026-12-12T20:00:00Z,2026-12-04T09:42:52+00:00,Unter,3.5,0.6454,MatchIQ-V3-Poisson,10,12,gewonnen,0:2,2,2026-12-14T14:11:37+00:00
+564785,Real Betis Balompié – Real Racing Club de Santander,Primera Division,2026-12-12T20:00:00Z,2026-12-04T09:42:52+00:00,Unter,4.5,0.7745,MatchIQ-V3-Poisson,14,13,gewonnen,1:1,2,2026-12-14T14:11:37+00:00
+567376,Gil Vicente FC – Sporting Clube de Portugal,Primeira Liga,2026-12-12T20:30:00Z,2026-12-04T09:42:52+00:00,Unter,3.5,0.7447,MatchIQ-V3-Poisson,11,12,verloren,0:4,4,2026-12-14T14:11:37+00:00
 558805,PSV – Telstar 1963,Eredivisie,2026-12-13T11:15:00Z,2026-12-05T13:23:25+00:00,Unter,4.5,0.7459,MatchIQ-V3-Poisson,14,14,offen,,,
 558498,SS Lazio – AS Roma,Serie A,2026-12-13T11:30:00Z,2026-12-05T13:23:25+00:00,Unter,4.5,0.7871,MatchIQ-V3-Poisson,13,14,offen,,,
 564787,Club Atlético de Madrid – Valencia CF,Primera Division,2026-12-13T13:00:00Z,2026-12-05T13:23:25+00:00,Über,1.5,0.7468,MatchIQ-V3-Poisson,14,15,offen,,,
@@ -452,3 +452,5 @@ spiel_id,spiel,wettbewerb,anpfiff,erstellt,richtung,linie,wahrscheinlichkeit,mod
 560701,Chelsea FC – Aston Villa FC,Premier League,2026-12-21T20:00:00Z,2026-12-13T23:49:59+00:00,Unter,4.5,0.7576,MatchIQ-V3-Poisson,15,15,offen,,,
 564788,Athletic Club – Real Betis Balompié,Primera Division,2026-12-21T20:00:00Z,2026-12-13T23:49:59+00:00,Über,1.5,0.7613,MatchIQ-V3-Poisson,15,15,offen,,,
 567387,FC Famalicão – FC Porto,Primeira Liga,2026-12-21T20:45:00Z,2026-12-13T23:49:59+00:00,Über,1.5,0.7621,MatchIQ-V3-Poisson,13,11,offen,,,
+567384,Sporting Clube de Braga – Académico de Viseu FC,Primeira Liga,2026-12-22T18:45:00Z,2026-12-14T14:11:37+00:00,Unter,3.5,0.7404,MatchIQ-V3-Poisson,12,12,offen,,,
+567385,Sporting Clube de Portugal – GD Estoril Praia,Primeira Liga,2026-12-22T20:45:00Z,2026-12-14T14:11:37+00:00,Über,1.5,0.7928,MatchIQ-V3-Poisson,14,13,offen,,,
