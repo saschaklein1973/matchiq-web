@@ -380,11 +380,11 @@ spiel_id,spiel,wettbewerb,anpfiff,erstellt,richtung,linie,wahrscheinlichkeit,mod
 559594,Olympique Lyonnais – Olympique de Marseille,Ligue 1,2026-12-13T19:45:00Z,2026-12-05T13:23:25+00:00,Über,1.5,0.7612,MatchIQ-V3-Poisson,10,11,gewonnen,1:2,3,2026-12-15T11:29:10+00:00
 564780,Real Madrid CF – CA Osasuna,Primera Division,2026-12-13T20:00:00Z,2026-12-05T13:23:25+00:00,Unter,4.5,0.7799,MatchIQ-V3-Poisson,15,14,verloren,5:0,5,2026-12-15T11:29:10+00:00
 567382,FC Porto – CF Estrela da Amadora,Primeira Liga,2026-12-13T20:30:00Z,2026-12-05T13:23:25+00:00,Unter,3.5,0.6366,MatchIQ-V3-Poisson,10,12,verloren,3:2,5,2026-12-15T11:29:10+00:00
-558497,Atalanta BC – Genoa CFC,Serie A,2026-12-14T17:30:00Z,2026-12-06T21:53:50+00:00,Über,1.5,0.7993,MatchIQ-V3-Poisson,13,15,offen,,,
-558496,Juventus FC – AC Monza,Serie A,2026-12-14T19:45:00Z,2026-12-06T21:53:50+00:00,Unter,3.5,0.6313,MatchIQ-V3-Poisson,12,12,offen,,,
-560684,Hull City AFC – Tottenham Hotspur FC,Premier League,2026-12-14T20:00:00Z,2026-12-06T21:53:50+00:00,Unter,3.5,0.7927,MatchIQ-V3-Poisson,13,13,offen,,,
-564778,RCD Espanyol de Barcelona – RC Celta de Vigo,Primera Division,2026-12-14T20:00:00Z,2026-12-06T21:53:50+00:00,Unter,2.5,0.6381,MatchIQ-V3-Poisson,14,15,offen,,,
-567381,Sport Lisboa e Benfica – Sporting Clube de Braga,Primeira Liga,2026-12-14T20:15:00Z,2026-12-06T21:53:50+00:00,Über,1.5,0.7513,MatchIQ-V3-Poisson,12,12,offen,,,
+558497,Atalanta BC – Genoa CFC,Serie A,2026-12-14T17:30:00Z,2026-12-06T21:53:50+00:00,Über,1.5,0.7993,MatchIQ-V3-Poisson,13,15,gewonnen,3:0,3,2026-12-16T05:57:54+00:00
+558496,Juventus FC – AC Monza,Serie A,2026-12-14T19:45:00Z,2026-12-06T21:53:50+00:00,Unter,3.5,0.6313,MatchIQ-V3-Poisson,12,12,gewonnen,1:2,3,2026-12-16T05:57:54+00:00
+560684,Hull City AFC – Tottenham Hotspur FC,Premier League,2026-12-14T20:00:00Z,2026-12-06T21:53:50+00:00,Unter,3.5,0.7927,MatchIQ-V3-Poisson,13,13,gewonnen,2:0,2,2026-12-16T05:57:54+00:00
+564778,RCD Espanyol de Barcelona – RC Celta de Vigo,Primera Division,2026-12-14T20:00:00Z,2026-12-06T21:53:50+00:00,Unter,2.5,0.6381,MatchIQ-V3-Poisson,14,15,gewonnen,1:1,2,2026-12-16T05:57:54+00:00
+567381,Sport Lisboa e Benfica – Sporting Clube de Braga,Primeira Liga,2026-12-14T20:15:00Z,2026-12-06T21:53:50+00:00,Über,1.5,0.7513,MatchIQ-V3-Poisson,12,12,gewonnen,3:2,5,2026-12-16T05:57:54+00:00
 558482,Frosinone Calcio – SS Lazio,Serie A,2026-12-18T17:30:00Z,2026-12-10T10:26:51+00:00,Unter,4.5,0.7615,MatchIQ-V3-Poisson,13,14,offen,,,
 558794,Telstar 1963 – Willem II Tilburg,Eredivisie,2026-12-18T19:00:00Z,2026-12-10T10:26:51+00:00,Über,2.5,0.688,MatchIQ-V3-Poisson,15,15,offen,,,
 565894,FC Bayern München – SV Werder Bremen,Bundesliga,2026-12-18T19:30:00Z,2026-12-10T10:26:51+00:00,Unter,4.5,0.7752,MatchIQ-V3-Poisson,11,12,offen,,,
