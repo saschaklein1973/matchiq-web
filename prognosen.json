@@ -7789,5 +7789,61 @@
     "heim_spiele": 15,
     "gast_spiele": 15,
     "status": "offen"
+  },
+  {
+    "spiel_id": 560706,
+    "spiel": "Coventry City FC – Chelsea FC",
+    "wettbewerb": "Premier League",
+    "anpfiff": "2026-12-27T14:00:00Z",
+    "erstellt": "2026-12-19T05:15:58+00:00",
+    "richtung": "Unter",
+    "linie": 4.5,
+    "wahrscheinlichkeit": 0.7558,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 14,
+    "gast_spiele": 15,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 567395,
+    "spiel": "CD Santa Clara – CF Estrela da Amadora",
+    "wettbewerb": "Primeira Liga",
+    "anpfiff": "2026-12-27T15:30:00Z",
+    "erstellt": "2026-12-19T05:15:58+00:00",
+    "richtung": "Über",
+    "linie": 1.5,
+    "wahrscheinlichkeit": 0.7881,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 13,
+    "gast_spiele": 14,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 560703,
+    "spiel": "Manchester United FC – Nottingham Forest FC",
+    "wettbewerb": "Premier League",
+    "anpfiff": "2026-12-27T16:30:00Z",
+    "erstellt": "2026-12-19T05:15:58+00:00",
+    "richtung": "Über",
+    "linie": 1.5,
+    "wahrscheinlichkeit": 0.7976,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 15,
+    "gast_spiele": 14,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 560704,
+    "spiel": "Crystal Palace FC – Arsenal FC",
+    "wettbewerb": "Premier League",
+    "anpfiff": "2026-12-27T19:00:00Z",
+    "erstellt": "2026-12-19T05:15:58+00:00",
+    "richtung": "Über",
+    "linie": 1.5,
+    "wahrscheinlichkeit": 0.7905,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 15,
+    "gast_spiele": 15,
+    "status": "offen"
   }
 ]

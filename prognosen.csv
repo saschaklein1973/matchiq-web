@@ -473,3 +473,7 @@ spiel_id,spiel,wettbewerb,anpfiff,erstellt,richtung,linie,wahrscheinlichkeit,mod
 562036,Charlton Athletic FC – Southampton FC,Championship,2026-12-26T15:00:00Z,2026-12-18T05:27:00+00:00,Über,1.5,0.7462,MatchIQ-V3-Poisson,15,15,offen,,,
 560710,Hull City AFC – Liverpool FC,Premier League,2026-12-26T17:30:00Z,2026-12-18T05:27:00+00:00,Unter,3.5,0.7565,MatchIQ-V3-Poisson,14,15,offen,,,
 560707,Newcastle United FC – Manchester City FC,Premier League,2026-12-26T20:00:00Z,2026-12-18T05:27:00+00:00,Über,1.5,0.7793,MatchIQ-V3-Poisson,15,15,offen,,,
+560706,Coventry City FC – Chelsea FC,Premier League,2026-12-27T14:00:00Z,2026-12-19T05:15:58+00:00,Unter,4.5,0.7558,MatchIQ-V3-Poisson,14,15,offen,,,
+567395,CD Santa Clara – CF Estrela da Amadora,Primeira Liga,2026-12-27T15:30:00Z,2026-12-19T05:15:58+00:00,Über,1.5,0.7881,MatchIQ-V3-Poisson,13,14,offen,,,
+560703,Manchester United FC – Nottingham Forest FC,Premier League,2026-12-27T16:30:00Z,2026-12-19T05:15:58+00:00,Über,1.5,0.7976,MatchIQ-V3-Poisson,15,14,offen,,,
+560704,Crystal Palace FC – Arsenal FC,Premier League,2026-12-27T19:00:00Z,2026-12-19T05:15:58+00:00,Über,1.5,0.7905,MatchIQ-V3-Poisson,15,15,offen,,,
