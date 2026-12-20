@@ -423,28 +423,28 @@ spiel_id,spiel,wettbewerb,anpfiff,erstellt,richtung,linie,wahrscheinlichkeit,mod
 558799,FC Utrecht – SC Heerenveen,Eredivisie,2026-12-19T20:00:00Z,2026-12-11T05:53:54+00:00,Über,2.5,0.6995,MatchIQ-V3-Poisson,12,14,offen,,,
 564793,FC Barcelona – Real Sociedad de Fútbol,Primera Division,2026-12-19T20:00:00Z,2026-12-11T05:53:54+00:00,Über,2.5,0.7402,MatchIQ-V3-Poisson,15,15,offen,,,
 567391,FC Arouca – Casa Pia AC,Primeira Liga,2026-12-19T20:30:00Z,2026-12-11T05:53:54+00:00,Unter,3.5,0.7941,MatchIQ-V3-Poisson,12,13,offen,,,
-558798,NEC – ADO Den Haag,Eredivisie,2026-12-20T11:15:00Z,2026-12-13T06:27:04+00:00,Unter,3.5,0.6355,MatchIQ-V3-Poisson,12,14,offen,,,
-558484,ACF Fiorentina – Bologna FC 1909,Serie A,2026-12-20T11:30:00Z,2026-12-13T06:27:04+00:00,Über,1.5,0.7709,MatchIQ-V3-Poisson,13,15,offen,,,
-564795,Rayo Vallecano de Madrid – Málaga CF,Primera Division,2026-12-20T13:00:00Z,2026-12-13T06:27:04+00:00,Über,1.5,0.7928,MatchIQ-V3-Poisson,15,14,offen,,,
-558792,SC Cambuur-Leeuwarden – FC Groningen,Eredivisie,2026-12-20T13:30:00Z,2026-12-13T06:27:04+00:00,Über,2.5,0.7403,MatchIQ-V3-Poisson,14,12,offen,,,
-558797,Feyenoord Rotterdam – FC Twente '65,Eredivisie,2026-12-20T13:30:00Z,2026-12-13T06:27:04+00:00,Über,2.5,0.6676,MatchIQ-V3-Poisson,14,13,offen,,,
-558487,Torino FC – Cagliari Calcio,Serie A,2026-12-20T14:00:00Z,2026-12-13T06:27:04+00:00,Über,1.5,0.7649,MatchIQ-V3-Poisson,14,15,offen,,,
-558488,Venezia FC – AC Monza,Serie A,2026-12-20T14:00:00Z,2026-12-13T06:27:04+00:00,Über,1.5,0.7921,MatchIQ-V3-Poisson,15,12,offen,,,
-560693,Brighton & Hove Albion FC – Ipswich Town FC,Premier League,2026-12-20T14:00:00Z,2026-12-13T06:27:04+00:00,Über,1.5,0.7861,MatchIQ-V3-Poisson,14,15,offen,,,
-560694,Nottingham Forest FC – Everton FC,Premier League,2026-12-20T14:00:00Z,2026-12-13T06:27:04+00:00,Unter,3.5,0.7877,MatchIQ-V3-Poisson,13,14,offen,,,
-560697,Sunderland AFC – Crystal Palace FC,Premier League,2026-12-20T14:00:00Z,2026-12-13T06:27:04+00:00,Über,1.5,0.7558,MatchIQ-V3-Poisson,14,14,offen,,,
-565897,SC Freiburg – VfB Stuttgart,Bundesliga,2026-12-20T14:30:00Z,2026-12-13T06:27:04+00:00,Unter,4.5,0.785,MatchIQ-V3-Poisson,11,13,offen,,,
-564794,RC Celta de Vigo – Club Atlético de Madrid,Primera Division,2026-12-20T15:15:00Z,2026-12-13T06:27:04+00:00,Über,1.5,0.752,MatchIQ-V3-Poisson,15,15,offen,,,
-567390,CD Nacional – Moreirense FC,Primeira Liga,2026-12-20T15:30:00Z,2026-12-13T06:27:04+00:00,Über,1.5,0.777,MatchIQ-V3-Poisson,13,12,offen,,,
-558796,Go Ahead Eagles – AFC Ajax,Eredivisie,2026-12-20T15:45:00Z,2026-12-13T06:27:04+00:00,Unter,4.5,0.7592,MatchIQ-V3-Poisson,13,13,offen,,,
-560699,Arsenal FC – Manchester United FC,Premier League,2026-12-20T16:30:00Z,2026-12-13T06:27:04+00:00,Über,1.5,0.7772,MatchIQ-V3-Poisson,14,14,offen,,,
-565900,1. FC Union Berlin – TSG 1899 Hoffenheim,Bundesliga,2026-12-20T16:30:00Z,2026-12-13T06:27:04+00:00,Über,1.5,0.7561,MatchIQ-V3-Poisson,11,10,offen,,,
-558485,Genoa CFC – Udinese Calcio,Serie A,2026-12-20T17:00:00Z,2026-12-13T06:27:04+00:00,Über,1.5,0.7674,MatchIQ-V3-Poisson,15,14,offen,,,
-564789,Getafe CF – Levante UD,Primera Division,2026-12-20T17:30:00Z,2026-12-13T06:27:04+00:00,Unter,3.5,0.767,MatchIQ-V3-Poisson,15,15,offen,,,
-564790,Deportivo Alavés – Elche CF,Primera Division,2026-12-20T17:30:00Z,2026-12-13T06:27:04+00:00,Über,1.5,0.7642,MatchIQ-V3-Poisson,15,15,offen,,,
-567386,CF Estrela da Amadora – CS Marítimo,Primeira Liga,2026-12-20T18:00:00Z,2026-12-13T06:27:04+00:00,Unter,3.5,0.6304,MatchIQ-V3-Poisson,13,12,offen,,,
-565893,FC Schalke 04 – Borussia Mönchengladbach,Bundesliga,2026-12-20T18:30:00Z,2026-12-13T06:27:04+00:00,Über,1.5,0.779,MatchIQ-V3-Poisson,13,11,offen,,,
-558795,PSV – PEC Zwolle,Eredivisie,2026-12-20T19:00:00Z,2026-12-13T06:27:04+00:00,Unter,4.5,0.7654,MatchIQ-V3-Poisson,15,11,offen,,,
+558798,NEC – ADO Den Haag,Eredivisie,2026-12-20T11:15:00Z,2026-12-13T06:27:04+00:00,Unter,3.5,0.6355,MatchIQ-V3-Poisson,12,14,gewonnen,3:0,3,2026-12-20T23:36:05+00:00
+558484,ACF Fiorentina – Bologna FC 1909,Serie A,2026-12-20T11:30:00Z,2026-12-13T06:27:04+00:00,Über,1.5,0.7709,MatchIQ-V3-Poisson,13,15,gewonnen,1:3,4,2026-12-20T23:36:05+00:00
+564795,Rayo Vallecano de Madrid – Málaga CF,Primera Division,2026-12-20T13:00:00Z,2026-12-13T06:27:04+00:00,Über,1.5,0.7928,MatchIQ-V3-Poisson,15,14,gewonnen,3:2,5,2026-12-20T23:36:05+00:00
+558792,SC Cambuur-Leeuwarden – FC Groningen,Eredivisie,2026-12-20T13:30:00Z,2026-12-13T06:27:04+00:00,Über,2.5,0.7403,MatchIQ-V3-Poisson,14,12,gewonnen,1:2,3,2026-12-20T23:36:05+00:00
+558797,Feyenoord Rotterdam – FC Twente '65,Eredivisie,2026-12-20T13:30:00Z,2026-12-13T06:27:04+00:00,Über,2.5,0.6676,MatchIQ-V3-Poisson,14,13,gewonnen,1:4,5,2026-12-20T23:36:05+00:00
+558487,Torino FC – Cagliari Calcio,Serie A,2026-12-20T14:00:00Z,2026-12-13T06:27:04+00:00,Über,1.5,0.7649,MatchIQ-V3-Poisson,14,15,verloren,1:0,1,2026-12-20T23:36:05+00:00
+558488,Venezia FC – AC Monza,Serie A,2026-12-20T14:00:00Z,2026-12-13T06:27:04+00:00,Über,1.5,0.7921,MatchIQ-V3-Poisson,15,12,gewonnen,1:2,3,2026-12-20T23:36:05+00:00
+560693,Brighton & Hove Albion FC – Ipswich Town FC,Premier League,2026-12-20T14:00:00Z,2026-12-13T06:27:04+00:00,Über,1.5,0.7861,MatchIQ-V3-Poisson,14,15,gewonnen,4:0,4,2026-12-20T23:36:05+00:00
+560694,Nottingham Forest FC – Everton FC,Premier League,2026-12-20T14:00:00Z,2026-12-13T06:27:04+00:00,Unter,3.5,0.7877,MatchIQ-V3-Poisson,13,14,gewonnen,2:1,3,2026-12-20T23:36:05+00:00
+560697,Sunderland AFC – Crystal Palace FC,Premier League,2026-12-20T14:00:00Z,2026-12-13T06:27:04+00:00,Über,1.5,0.7558,MatchIQ-V3-Poisson,14,14,gewonnen,2:2,4,2026-12-20T23:36:05+00:00
+565897,SC Freiburg – VfB Stuttgart,Bundesliga,2026-12-20T14:30:00Z,2026-12-13T06:27:04+00:00,Unter,4.5,0.785,MatchIQ-V3-Poisson,11,13,gewonnen,2:1,3,2026-12-20T23:36:05+00:00
+564794,RC Celta de Vigo – Club Atlético de Madrid,Primera Division,2026-12-20T15:15:00Z,2026-12-13T06:27:04+00:00,Über,1.5,0.752,MatchIQ-V3-Poisson,15,15,gewonnen,0:2,2,2026-12-20T23:36:05+00:00
+567390,CD Nacional – Moreirense FC,Primeira Liga,2026-12-20T15:30:00Z,2026-12-13T06:27:04+00:00,Über,1.5,0.777,MatchIQ-V3-Poisson,13,12,gewonnen,1:1,2,2026-12-20T23:36:05+00:00
+558796,Go Ahead Eagles – AFC Ajax,Eredivisie,2026-12-20T15:45:00Z,2026-12-13T06:27:04+00:00,Unter,4.5,0.7592,MatchIQ-V3-Poisson,13,13,gewonnen,0:0,0,2026-12-20T23:36:05+00:00
+560699,Arsenal FC – Manchester United FC,Premier League,2026-12-20T16:30:00Z,2026-12-13T06:27:04+00:00,Über,1.5,0.7772,MatchIQ-V3-Poisson,14,14,gewonnen,3:2,5,2026-12-20T23:36:05+00:00
+565900,1. FC Union Berlin – TSG 1899 Hoffenheim,Bundesliga,2026-12-20T16:30:00Z,2026-12-13T06:27:04+00:00,Über,1.5,0.7561,MatchIQ-V3-Poisson,11,10,gewonnen,1:5,6,2026-12-20T23:36:05+00:00
+558485,Genoa CFC – Udinese Calcio,Serie A,2026-12-20T17:00:00Z,2026-12-13T06:27:04+00:00,Über,1.5,0.7674,MatchIQ-V3-Poisson,15,14,gewonnen,0:2,2,2026-12-20T23:36:05+00:00
+564789,Getafe CF – Levante UD,Primera Division,2026-12-20T17:30:00Z,2026-12-13T06:27:04+00:00,Unter,3.5,0.767,MatchIQ-V3-Poisson,15,15,gewonnen,1:0,1,2026-12-20T23:36:05+00:00
+564790,Deportivo Alavés – Elche CF,Primera Division,2026-12-20T17:30:00Z,2026-12-13T06:27:04+00:00,Über,1.5,0.7642,MatchIQ-V3-Poisson,15,15,gewonnen,2:0,2,2026-12-20T23:36:05+00:00
+567386,CF Estrela da Amadora – CS Marítimo,Primeira Liga,2026-12-20T18:00:00Z,2026-12-13T06:27:04+00:00,Unter,3.5,0.6304,MatchIQ-V3-Poisson,13,12,gewonnen,1:1,2,2026-12-20T23:36:05+00:00
+565893,FC Schalke 04 – Borussia Mönchengladbach,Bundesliga,2026-12-20T18:30:00Z,2026-12-13T06:27:04+00:00,Über,1.5,0.779,MatchIQ-V3-Poisson,13,11,gewonnen,2:1,3,2026-12-20T23:36:05+00:00
+558795,PSV – PEC Zwolle,Eredivisie,2026-12-20T19:00:00Z,2026-12-13T06:27:04+00:00,Unter,4.5,0.7654,MatchIQ-V3-Poisson,15,11,gewonnen,1:0,1,2026-12-20T23:36:05+00:00
 558483,Atalanta BC – SSC Napoli,Serie A,2026-12-20T19:45:00Z,2026-12-13T06:27:04+00:00,Über,1.5,0.7955,MatchIQ-V3-Poisson,14,15,offen,,,
 564796,RC Deportivo La Coruña – Real Madrid CF,Primera Division,2026-12-20T20:00:00Z,2026-12-13T06:27:04+00:00,Über,1.5,0.7773,MatchIQ-V3-Poisson,15,15,offen,,,
 567389,CD Santa Clara – Vitória SC,Primeira Liga,2026-12-20T20:30:00Z,2026-12-13T06:27:04+00:00,Unter,3.5,0.7806,MatchIQ-V3-Poisson,13,13,offen,,,
