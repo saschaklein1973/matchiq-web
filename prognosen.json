@@ -6570,7 +6570,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 13,
     "gast_spiele": 14,
-    "status": "offen"
+    "status": "verloren",
+    "ergebnis": "2:6",
+    "tore": 8,
+    "ausgewertet": "2026-12-20T00:59:41+00:00"
   },
   {
     "spiel_id": 558794,
@@ -6584,7 +6587,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 15,
     "gast_spiele": 15,
-    "status": "offen"
+    "status": "verloren",
+    "ergebnis": "2:0",
+    "tore": 2,
+    "ausgewertet": "2026-12-20T00:59:41+00:00"
   },
   {
     "spiel_id": 565894,
@@ -6598,7 +6604,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 11,
     "gast_spiele": 12,
-    "status": "offen"
+    "status": "gewonnen",
+    "ergebnis": "2:0",
+    "tore": 2,
+    "ausgewertet": "2026-12-20T00:59:41+00:00"
   },
   {
     "spiel_id": 558486,
@@ -6612,7 +6621,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 14,
     "gast_spiele": 15,
-    "status": "offen"
+    "status": "verloren",
+    "ergebnis": "1:5",
+    "tore": 6,
+    "ausgewertet": "2026-12-20T00:59:41+00:00"
   },
   {
     "spiel_id": 562021,
@@ -6626,7 +6638,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 15,
     "gast_spiele": 15,
-    "status": "offen"
+    "status": "gewonnen",
+    "ergebnis": "2:0",
+    "tore": 2,
+    "ausgewertet": "2026-12-20T00:59:41+00:00"
   },
   {
     "spiel_id": 560695,
@@ -7931,6 +7946,48 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 15,
     "gast_spiele": 15,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 567399,
+    "spiel": "CS Marítimo – Sporting Clube de Braga",
+    "wettbewerb": "Primeira Liga",
+    "anpfiff": "2026-12-28T18:00:00Z",
+    "erstellt": "2026-12-20T00:59:41+00:00",
+    "richtung": "Über",
+    "linie": 1.5,
+    "wahrscheinlichkeit": 0.74,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 12,
+    "gast_spiele": 13,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 567398,
+    "spiel": "Gil Vicente FC – FC Arouca",
+    "wettbewerb": "Primeira Liga",
+    "anpfiff": "2026-12-28T18:45:00Z",
+    "erstellt": "2026-12-20T00:59:41+00:00",
+    "richtung": "Über",
+    "linie": 1.5,
+    "wahrscheinlichkeit": 0.6552,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 14,
+    "gast_spiele": 13,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 567394,
+    "spiel": "FC Porto – CD Nacional",
+    "wettbewerb": "Primeira Liga",
+    "anpfiff": "2026-12-28T20:45:00Z",
+    "erstellt": "2026-12-20T00:59:41+00:00",
+    "richtung": "Über",
+    "linie": 1.5,
+    "wahrscheinlichkeit": 0.7818,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 12,
+    "gast_spiele": 14,
     "status": "offen"
   }
 ]
