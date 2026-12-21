@@ -419,10 +419,10 @@ spiel_id,spiel,wettbewerb,anpfiff,erstellt,richtung,linie,wahrscheinlichkeit,mod
 565898,RB Leipzig – Borussia Dortmund,Bundesliga,2026-12-19T17:30:00Z,2026-12-11T05:53:54+00:00,Unter,4.5,0.7779,MatchIQ-V3-Poisson,11,11,gewonnen,2:0,2,2026-12-19T21:21:48+00:00
 558793,Fortuna Sittard – Sparta Rotterdam,Eredivisie,2026-12-19T17:45:00Z,2026-12-11T05:53:54+00:00,Unter,4.5,0.7542,MatchIQ-V3-Poisson,14,13,gewonnen,1:2,3,2026-12-19T21:21:48+00:00
 567388,FC Alverca – Gil Vicente FC,Primeira Liga,2026-12-19T18:00:00Z,2026-12-11T05:53:54+00:00,Unter,3.5,0.7459,MatchIQ-V3-Poisson,11,12,gewonnen,0:1,1,2026-12-19T21:21:48+00:00
-558481,AS Roma – Juventus FC,Serie A,2026-12-19T19:45:00Z,2026-12-11T05:53:54+00:00,Unter,4.5,0.7967,MatchIQ-V3-Poisson,15,13,offen,,,
-558799,FC Utrecht – SC Heerenveen,Eredivisie,2026-12-19T20:00:00Z,2026-12-11T05:53:54+00:00,Über,2.5,0.6995,MatchIQ-V3-Poisson,12,14,offen,,,
-564793,FC Barcelona – Real Sociedad de Fútbol,Primera Division,2026-12-19T20:00:00Z,2026-12-11T05:53:54+00:00,Über,2.5,0.7402,MatchIQ-V3-Poisson,15,15,offen,,,
-567391,FC Arouca – Casa Pia AC,Primeira Liga,2026-12-19T20:30:00Z,2026-12-11T05:53:54+00:00,Unter,3.5,0.7941,MatchIQ-V3-Poisson,12,13,offen,,,
+558481,AS Roma – Juventus FC,Serie A,2026-12-19T19:45:00Z,2026-12-11T05:53:54+00:00,Unter,4.5,0.7967,MatchIQ-V3-Poisson,15,13,gewonnen,0:3,3,2026-12-21T05:44:13+00:00
+558799,FC Utrecht – SC Heerenveen,Eredivisie,2026-12-19T20:00:00Z,2026-12-11T05:53:54+00:00,Über,2.5,0.6995,MatchIQ-V3-Poisson,12,14,verloren,0:0,0,2026-12-21T05:44:13+00:00
+564793,FC Barcelona – Real Sociedad de Fútbol,Primera Division,2026-12-19T20:00:00Z,2026-12-11T05:53:54+00:00,Über,2.5,0.7402,MatchIQ-V3-Poisson,15,15,gewonnen,3:0,3,2026-12-21T05:44:13+00:00
+567391,FC Arouca – Casa Pia AC,Primeira Liga,2026-12-19T20:30:00Z,2026-12-11T05:53:54+00:00,Unter,3.5,0.7941,MatchIQ-V3-Poisson,12,13,gewonnen,1:1,2,2026-12-21T05:44:13+00:00
 558798,NEC – ADO Den Haag,Eredivisie,2026-12-20T11:15:00Z,2026-12-13T06:27:04+00:00,Unter,3.5,0.6355,MatchIQ-V3-Poisson,12,14,gewonnen,3:0,3,2026-12-20T23:36:05+00:00
 558484,ACF Fiorentina – Bologna FC 1909,Serie A,2026-12-20T11:30:00Z,2026-12-13T06:27:04+00:00,Über,1.5,0.7709,MatchIQ-V3-Poisson,13,15,gewonnen,1:3,4,2026-12-20T23:36:05+00:00
 564795,Rayo Vallecano de Madrid – Málaga CF,Primera Division,2026-12-20T13:00:00Z,2026-12-13T06:27:04+00:00,Über,1.5,0.7928,MatchIQ-V3-Poisson,15,14,gewonnen,3:2,5,2026-12-20T23:36:05+00:00
@@ -480,3 +480,20 @@ spiel_id,spiel,wettbewerb,anpfiff,erstellt,richtung,linie,wahrscheinlichkeit,mod
 567399,CS Marítimo – Sporting Clube de Braga,Primeira Liga,2026-12-28T18:00:00Z,2026-12-20T00:59:41+00:00,Über,1.5,0.74,MatchIQ-V3-Poisson,12,13,offen,,,
 567398,Gil Vicente FC – FC Arouca,Primeira Liga,2026-12-28T18:45:00Z,2026-12-20T00:59:41+00:00,Über,1.5,0.6552,MatchIQ-V3-Poisson,14,13,offen,,,
 567394,FC Porto – CD Nacional,Primeira Liga,2026-12-28T20:45:00Z,2026-12-20T00:59:41+00:00,Über,1.5,0.7818,MatchIQ-V3-Poisson,12,14,offen,,,
+562044,Wrexham AFC – Blackburn Rovers FC,Championship,2026-12-29T18:00:00Z,2026-12-21T05:44:13+00:00,Über,1.5,0.7665,MatchIQ-V3-Poisson,15,15,offen,,,
+567393,Casa Pia AC – FC Famalicão,Primeira Liga,2026-12-29T18:45:00Z,2026-12-21T05:44:13+00:00,Über,1.5,0.7569,MatchIQ-V3-Poisson,15,14,offen,,,
+560716,Hull City AFC – Leeds United FC,Premier League,2026-12-29T19:30:00Z,2026-12-21T05:44:13+00:00,Unter,3.5,0.7874,MatchIQ-V3-Poisson,15,15,offen,,,
+560719,Tottenham Hotspur FC – Brighton & Hove Albion FC,Premier League,2026-12-29T19:30:00Z,2026-12-21T05:44:13+00:00,Unter,3.5,0.765,MatchIQ-V3-Poisson,15,15,offen,,,
+562037,West Bromwich Albion FC – Preston North End FC,Championship,2026-12-29T19:45:00Z,2026-12-21T05:44:13+00:00,Über,1.5,0.7506,MatchIQ-V3-Poisson,15,15,offen,,,
+562038,Derby County FC – Sheffield United FC,Championship,2026-12-29T19:45:00Z,2026-12-21T05:44:13+00:00,Über,1.5,0.7481,MatchIQ-V3-Poisson,15,15,offen,,,
+562039,Swansea City AFC – Queens Park Rangers FC,Championship,2026-12-29T19:45:00Z,2026-12-21T05:44:13+00:00,Über,1.5,0.7729,MatchIQ-V3-Poisson,15,15,offen,,,
+562040,Watford FC – Wolverhampton Wanderers FC,Championship,2026-12-29T19:45:00Z,2026-12-21T05:44:13+00:00,Unter,3.5,0.7464,MatchIQ-V3-Poisson,15,15,offen,,,
+562042,Norwich City FC – Charlton Athletic FC,Championship,2026-12-29T19:45:00Z,2026-12-21T05:44:13+00:00,Über,1.5,0.7865,MatchIQ-V3-Poisson,15,15,offen,,,
+562043,Burnley FC – Lincoln City FC,Championship,2026-12-29T19:45:00Z,2026-12-21T05:44:13+00:00,Unter,3.5,0.6482,MatchIQ-V3-Poisson,15,15,offen,,,
+562046,Middlesbrough FC – Bolton Wanderers FC,Championship,2026-12-29T19:45:00Z,2026-12-21T05:44:13+00:00,Unter,3.5,0.6462,MatchIQ-V3-Poisson,15,15,offen,,,
+562047,Bristol City FC – Stoke City FC,Championship,2026-12-29T19:45:00Z,2026-12-21T05:44:13+00:00,Über,1.5,0.7369,MatchIQ-V3-Poisson,15,15,offen,,,
+562048,Millwall FC – Portsmouth FC,Championship,2026-12-29T19:45:00Z,2026-12-21T05:44:13+00:00,Unter,3.5,0.7994,MatchIQ-V3-Poisson,15,15,offen,,,
+562045,Birmingham City FC – Cardiff City FC,Championship,2026-12-29T20:00:00Z,2026-12-21T05:44:13+00:00,Unter,4.5,0.7606,MatchIQ-V3-Poisson,15,15,offen,,,
+560720,Everton FC – Manchester City FC,Premier League,2026-12-29T20:15:00Z,2026-12-21T05:44:13+00:00,Über,1.5,0.778,MatchIQ-V3-Poisson,15,15,offen,,,
+562041,Southampton FC – West Ham United FC,Championship,2026-12-29T20:15:00Z,2026-12-21T05:44:13+00:00,Über,1.5,0.7629,MatchIQ-V3-Poisson,15,15,offen,,,
+567397,Sport Lisboa e Benfica – Sporting Clube de Portugal,Primeira Liga,2026-12-29T20:45:00Z,2026-12-21T05:44:13+00:00,Unter,4.5,0.7907,MatchIQ-V3-Poisson,13,14,offen,,,
