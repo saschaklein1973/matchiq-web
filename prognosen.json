@@ -7590,7 +7590,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 14,
     "gast_spiele": 15,
-    "status": "offen"
+    "status": "gewonnen",
+    "ergebnis": "2:2",
+    "tore": 4,
+    "ausgewertet": "2026-12-22T06:46:05+00:00"
   },
   {
     "spiel_id": 564796,
@@ -7604,7 +7607,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 15,
     "gast_spiele": 15,
-    "status": "offen"
+    "status": "gewonnen",
+    "ergebnis": "0:3",
+    "tore": 3,
+    "ausgewertet": "2026-12-22T06:46:05+00:00"
   },
   {
     "spiel_id": 567389,
@@ -7618,7 +7624,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 13,
     "gast_spiele": 13,
-    "status": "offen"
+    "status": "gewonnen",
+    "ergebnis": "1:1",
+    "tore": 2,
+    "ausgewertet": "2026-12-22T06:46:05+00:00"
   },
   {
     "spiel_id": 567383,
@@ -8304,6 +8313,118 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 13,
     "gast_spiele": 14,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 560712,
+    "spiel": "Fulham FC – Arsenal FC",
+    "wettbewerb": "Premier League",
+    "anpfiff": "2026-12-30T19:30:00Z",
+    "erstellt": "2026-12-22T06:46:05+00:00",
+    "richtung": "Unter",
+    "linie": 3.5,
+    "wahrscheinlichkeit": 0.7611,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 15,
+    "gast_spiele": 15,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 560713,
+    "spiel": "Coventry City FC – Brentford FC",
+    "wettbewerb": "Premier League",
+    "anpfiff": "2026-12-30T19:30:00Z",
+    "erstellt": "2026-12-22T06:46:05+00:00",
+    "richtung": "Unter",
+    "linie": 3.5,
+    "wahrscheinlichkeit": 0.6397,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 15,
+    "gast_spiele": 15,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 560715,
+    "spiel": "Newcastle United FC – Nottingham Forest FC",
+    "wettbewerb": "Premier League",
+    "anpfiff": "2026-12-30T19:30:00Z",
+    "erstellt": "2026-12-22T06:46:05+00:00",
+    "richtung": "Über",
+    "linie": 1.5,
+    "wahrscheinlichkeit": 0.7467,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 15,
+    "gast_spiele": 15,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 560717,
+    "spiel": "Manchester United FC – Sunderland AFC",
+    "wettbewerb": "Premier League",
+    "anpfiff": "2026-12-30T19:30:00Z",
+    "erstellt": "2026-12-22T06:46:05+00:00",
+    "richtung": "Unter",
+    "linie": 3.5,
+    "wahrscheinlichkeit": 0.6298,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 15,
+    "gast_spiele": 15,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 560721,
+    "spiel": "Crystal Palace FC – AFC Bournemouth",
+    "wettbewerb": "Premier League",
+    "anpfiff": "2026-12-30T19:30:00Z",
+    "erstellt": "2026-12-22T06:46:05+00:00",
+    "richtung": "Unter",
+    "linie": 4.5,
+    "wahrscheinlichkeit": 0.7768,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 15,
+    "gast_spiele": 15,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 560714,
+    "spiel": "Aston Villa FC – Liverpool FC",
+    "wettbewerb": "Premier League",
+    "anpfiff": "2026-12-30T20:15:00Z",
+    "erstellt": "2026-12-22T06:46:05+00:00",
+    "richtung": "Über",
+    "linie": 1.5,
+    "wahrscheinlichkeit": 0.7609,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 15,
+    "gast_spiele": 15,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 560718,
+    "spiel": "Ipswich Town FC – Chelsea FC",
+    "wettbewerb": "Premier League",
+    "anpfiff": "2026-12-30T20:15:00Z",
+    "erstellt": "2026-12-22T06:46:05+00:00",
+    "richtung": "Unter",
+    "linie": 4.5,
+    "wahrscheinlichkeit": 0.7899,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 15,
+    "gast_spiele": 15,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 567400,
+    "spiel": "GD Estoril Praia – FC Alverca",
+    "wettbewerb": "Primeira Liga",
+    "anpfiff": "2026-12-30T20:15:00Z",
+    "erstellt": "2026-12-22T06:46:05+00:00",
+    "richtung": "Über",
+    "linie": 1.5,
+    "wahrscheinlichkeit": 0.7376,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 13,
+    "gast_spiele": 13,
     "status": "offen"
   }
 ]
