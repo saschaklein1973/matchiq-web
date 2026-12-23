@@ -452,7 +452,7 @@ spiel_id,spiel,wettbewerb,anpfiff,erstellt,richtung,linie,wahrscheinlichkeit,mod
 560701,Chelsea FC – Aston Villa FC,Premier League,2026-12-21T20:00:00Z,2026-12-13T23:49:59+00:00,Unter,4.5,0.7576,MatchIQ-V3-Poisson,15,15,offen,,,
 564788,Athletic Club – Real Betis Balompié,Primera Division,2026-12-21T20:00:00Z,2026-12-13T23:49:59+00:00,Über,1.5,0.7613,MatchIQ-V3-Poisson,15,15,offen,,,
 567387,FC Famalicão – FC Porto,Primeira Liga,2026-12-21T20:45:00Z,2026-12-13T23:49:59+00:00,Über,1.5,0.7621,MatchIQ-V3-Poisson,13,11,offen,,,
-567384,Sporting Clube de Braga – Académico de Viseu FC,Primeira Liga,2026-12-22T18:45:00Z,2026-12-14T14:11:37+00:00,Unter,3.5,0.7404,MatchIQ-V3-Poisson,12,12,offen,,,
+567384,Sporting Clube de Braga – Académico de Viseu FC,Primeira Liga,2026-12-22T18:45:00Z,2026-12-14T14:11:37+00:00,Unter,3.5,0.7404,MatchIQ-V3-Poisson,12,12,verloren,3:2,5,2026-12-23T02:24:18+00:00
 567385,Sporting Clube de Portugal – GD Estoril Praia,Primeira Liga,2026-12-22T20:45:00Z,2026-12-14T14:11:37+00:00,Über,1.5,0.7928,MatchIQ-V3-Poisson,14,13,offen,,,
 560702,Aston Villa FC – Leeds United FC,Premier League,2026-12-26T12:30:00Z,2026-12-18T05:27:00+00:00,Über,1.5,0.7349,MatchIQ-V3-Poisson,15,15,offen,,,
 562025,Bolton Wanderers FC – Burnley FC,Championship,2026-12-26T12:30:00Z,2026-12-18T05:27:00+00:00,Unter,4.5,0.7869,MatchIQ-V3-Poisson,15,15,offen,,,

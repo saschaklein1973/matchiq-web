@@ -7697,7 +7697,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 12,
     "gast_spiele": 12,
-    "status": "offen"
+    "status": "verloren",
+    "ergebnis": "3:2",
+    "tore": 5,
+    "ausgewertet": "2026-12-23T02:24:18+00:00"
   },
   {
     "spiel_id": 567385,
