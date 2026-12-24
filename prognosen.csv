@@ -453,7 +453,7 @@ spiel_id,spiel,wettbewerb,anpfiff,erstellt,richtung,linie,wahrscheinlichkeit,mod
 564788,Athletic Club – Real Betis Balompié,Primera Division,2026-12-21T20:00:00Z,2026-12-13T23:49:59+00:00,Über,1.5,0.7613,MatchIQ-V3-Poisson,15,15,gewonnen,2:1,3,2026-12-23T19:00:56+00:00
 567387,FC Famalicão – FC Porto,Primeira Liga,2026-12-21T20:45:00Z,2026-12-13T23:49:59+00:00,Über,1.5,0.7621,MatchIQ-V3-Poisson,13,11,gewonnen,3:4,7,2026-12-23T19:00:56+00:00
 567384,Sporting Clube de Braga – Académico de Viseu FC,Primeira Liga,2026-12-22T18:45:00Z,2026-12-14T14:11:37+00:00,Unter,3.5,0.7404,MatchIQ-V3-Poisson,12,12,verloren,3:2,5,2026-12-23T02:24:18+00:00
-567385,Sporting Clube de Portugal – GD Estoril Praia,Primeira Liga,2026-12-22T20:45:00Z,2026-12-14T14:11:37+00:00,Über,1.5,0.7928,MatchIQ-V3-Poisson,14,13,offen,,,
+567385,Sporting Clube de Portugal – GD Estoril Praia,Primeira Liga,2026-12-22T20:45:00Z,2026-12-14T14:11:37+00:00,Über,1.5,0.7928,MatchIQ-V3-Poisson,14,13,gewonnen,3:1,4,2026-12-24T17:16:50+00:00
 560702,Aston Villa FC – Leeds United FC,Premier League,2026-12-26T12:30:00Z,2026-12-18T05:27:00+00:00,Über,1.5,0.7349,MatchIQ-V3-Poisson,15,15,offen,,,
 562025,Bolton Wanderers FC – Burnley FC,Championship,2026-12-26T12:30:00Z,2026-12-18T05:27:00+00:00,Unter,4.5,0.7869,MatchIQ-V3-Poisson,15,15,offen,,,
 562026,Sheffield United FC – Middlesbrough FC,Championship,2026-12-26T12:30:00Z,2026-12-18T05:27:00+00:00,Über,1.5,0.7602,MatchIQ-V3-Poisson,15,15,offen,,,
@@ -505,3 +505,16 @@ spiel_id,spiel,wettbewerb,anpfiff,erstellt,richtung,linie,wahrscheinlichkeit,mod
 560714,Aston Villa FC – Liverpool FC,Premier League,2026-12-30T20:15:00Z,2026-12-22T06:46:05+00:00,Über,1.5,0.7609,MatchIQ-V3-Poisson,15,15,offen,,,
 560718,Ipswich Town FC – Chelsea FC,Premier League,2026-12-30T20:15:00Z,2026-12-22T06:46:05+00:00,Unter,4.5,0.7899,MatchIQ-V3-Poisson,15,15,offen,,,
 567400,GD Estoril Praia – FC Alverca,Primeira Liga,2026-12-30T20:15:00Z,2026-12-22T06:46:05+00:00,Über,1.5,0.7376,MatchIQ-V3-Poisson,13,13,offen,,,
+562059,Millwall FC – Wolverhampton Wanderers FC,Championship,2027-01-01T12:30:00Z,2026-12-24T17:16:50+00:00,Unter,3.5,0.7481,MatchIQ-V3-Poisson,15,15,offen,,,
+562049,Middlesbrough FC – Preston North End FC,Championship,2027-01-01T15:00:00Z,2026-12-24T17:16:50+00:00,Über,1.5,0.7602,MatchIQ-V3-Poisson,15,15,offen,,,
+562050,Southampton FC – Cardiff City FC,Championship,2027-01-01T15:00:00Z,2026-12-24T17:16:50+00:00,Unter,3.5,0.6358,MatchIQ-V3-Poisson,15,15,offen,,,
+562051,Watford FC – Queens Park Rangers FC,Championship,2027-01-01T15:00:00Z,2026-12-24T17:16:50+00:00,Über,1.5,0.7543,MatchIQ-V3-Poisson,15,15,offen,,,
+562053,Derby County FC – Blackburn Rovers FC,Championship,2027-01-01T15:00:00Z,2026-12-24T17:16:50+00:00,Über,1.5,0.7671,MatchIQ-V3-Poisson,15,15,offen,,,
+562054,Birmingham City FC – Portsmouth FC,Championship,2027-01-01T15:00:00Z,2026-12-24T17:16:50+00:00,Unter,3.5,0.7484,MatchIQ-V3-Poisson,15,15,offen,,,
+562055,West Bromwich Albion FC – Stoke City FC,Championship,2027-01-01T15:00:00Z,2026-12-24T17:16:50+00:00,Unter,3.5,0.7493,MatchIQ-V3-Poisson,15,15,offen,,,
+562056,Norwich City FC – Lincoln City FC,Championship,2027-01-01T15:00:00Z,2026-12-24T17:16:50+00:00,Unter,3.5,0.6303,MatchIQ-V3-Poisson,15,15,offen,,,
+562057,Swansea City AFC – Charlton Athletic FC,Championship,2027-01-01T15:00:00Z,2026-12-24T17:16:50+00:00,Über,1.5,0.7712,MatchIQ-V3-Poisson,15,15,offen,,,
+562058,Wrexham AFC – Bolton Wanderers FC,Championship,2027-01-01T15:00:00Z,2026-12-24T17:16:50+00:00,Über,1.5,0.7911,MatchIQ-V3-Poisson,15,15,offen,,,
+562060,Bristol City FC – West Ham United FC,Championship,2027-01-01T15:00:00Z,2026-12-24T17:16:50+00:00,Über,1.5,0.7655,MatchIQ-V3-Poisson,15,15,offen,,,
+562052,Burnley FC – Sheffield United FC,Championship,2027-01-01T17:30:00Z,2026-12-24T17:16:50+00:00,Über,1.5,0.7866,MatchIQ-V3-Poisson,15,15,offen,,,
+560724,Leeds United FC – Everton FC,Premier League,2027-01-01T20:00:00Z,2026-12-24T17:16:50+00:00,Unter,3.5,0.7492,MatchIQ-V3-Poisson,15,15,offen,,,
