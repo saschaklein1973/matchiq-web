@@ -558,3 +558,5 @@ spiel_id,spiel,wettbewerb,anpfiff,erstellt,richtung,linie,wahrscheinlichkeit,mod
 559585,Racing Club de Lens – Paris Saint-Germain FC,Ligue 1,2027-01-03T19:45:00Z,2026-12-26T13:09:09+00:00,Unter,3.5,0.6446,MatchIQ-V3-Poisson,12,14,offen,,,
 564804,RC Celta de Vigo – RC Deportivo La Coruña,Primera Division,2027-01-03T20:00:00Z,2026-12-26T13:09:09+00:00,Unter,3.5,0.7447,MatchIQ-V3-Poisson,15,15,offen,,,
 567392,Vitória SC – Rio Ave FC,Primeira Liga,2027-01-03T20:30:00Z,2026-12-26T13:09:09+00:00,Unter,3.5,0.7494,MatchIQ-V3-Poisson,15,14,offen,,,
+564803,Real Betis Balompié – Deportivo Alavés,Primera Division,2027-01-04T20:00:00Z,2026-12-27T05:49:05+00:00,Über,1.5,0.7926,MatchIQ-V3-Poisson,15,15,offen,,,
+567348,GD Estoril Praia – CS Marítimo,Primeira Liga,2027-01-04T20:15:00Z,2026-12-27T05:49:05+00:00,Über,1.5,0.7552,MatchIQ-V3-Poisson,14,13,offen,,,

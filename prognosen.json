@@ -9186,5 +9186,33 @@
     "heim_spiele": 15,
     "gast_spiele": 14,
     "status": "offen"
+  },
+  {
+    "spiel_id": 564803,
+    "spiel": "Real Betis Balompié – Deportivo Alavés",
+    "wettbewerb": "Primera Division",
+    "anpfiff": "2027-01-04T20:00:00Z",
+    "erstellt": "2026-12-27T05:49:05+00:00",
+    "richtung": "Über",
+    "linie": 1.5,
+    "wahrscheinlichkeit": 0.7926,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 15,
+    "gast_spiele": 15,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 567348,
+    "spiel": "GD Estoril Praia – CS Marítimo",
+    "wettbewerb": "Primeira Liga",
+    "anpfiff": "2027-01-04T20:15:00Z",
+    "erstellt": "2026-12-27T05:49:05+00:00",
+    "richtung": "Über",
+    "linie": 1.5,
+    "wahrscheinlichkeit": 0.7552,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 14,
+    "gast_spiele": 13,
+    "status": "offen"
   }
 ]
