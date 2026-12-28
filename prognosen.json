@@ -7743,7 +7743,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 15,
     "gast_spiele": 15,
-    "status": "offen"
+    "status": "gewonnen",
+    "ergebnis": "2:0",
+    "tore": 2,
+    "ausgewertet": "2026-12-28T06:41:28+00:00"
   },
   {
     "spiel_id": 562025,
@@ -7757,7 +7760,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 15,
     "gast_spiele": 15,
-    "status": "offen"
+    "status": "gewonnen",
+    "ergebnis": "2:1",
+    "tore": 3,
+    "ausgewertet": "2026-12-28T06:41:28+00:00"
   },
   {
     "spiel_id": 562026,
@@ -7771,7 +7777,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 15,
     "gast_spiele": 15,
-    "status": "offen"
+    "status": "verloren",
+    "ergebnis": "1:0",
+    "tore": 1,
+    "ausgewertet": "2026-12-28T06:41:28+00:00"
   },
   {
     "spiel_id": 560705,
@@ -7785,7 +7794,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 15,
     "gast_spiele": 15,
-    "status": "offen"
+    "status": "gewonnen",
+    "ergebnis": "0:2",
+    "tore": 2,
+    "ausgewertet": "2026-12-28T06:41:28+00:00"
   },
   {
     "spiel_id": 560708,
@@ -7799,7 +7811,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 15,
     "gast_spiele": 15,
-    "status": "offen"
+    "status": "verloren",
+    "ergebnis": "0:4",
+    "tore": 4,
+    "ausgewertet": "2026-12-28T06:41:28+00:00"
   },
   {
     "spiel_id": 560709,
@@ -7813,7 +7828,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 15,
     "gast_spiele": 14,
-    "status": "offen"
+    "status": "verloren",
+    "ergebnis": "1:0",
+    "tore": 1,
+    "ausgewertet": "2026-12-28T06:41:28+00:00"
   },
   {
     "spiel_id": 560711,
@@ -7827,7 +7845,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 15,
     "gast_spiele": 15,
-    "status": "offen"
+    "status": "verloren",
+    "ergebnis": "0:0",
+    "tore": 0,
+    "ausgewertet": "2026-12-28T06:41:28+00:00"
   },
   {
     "spiel_id": 562027,
@@ -7841,7 +7862,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 15,
     "gast_spiele": 15,
-    "status": "offen"
+    "status": "gewonnen",
+    "ergebnis": "4:4",
+    "tore": 8,
+    "ausgewertet": "2026-12-28T06:41:28+00:00"
   },
   {
     "spiel_id": 562028,
@@ -7855,7 +7879,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 15,
     "gast_spiele": 15,
-    "status": "offen"
+    "status": "gewonnen",
+    "ergebnis": "0:2",
+    "tore": 2,
+    "ausgewertet": "2026-12-28T06:41:28+00:00"
   },
   {
     "spiel_id": 562029,
@@ -7869,7 +7896,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 15,
     "gast_spiele": 15,
-    "status": "offen"
+    "status": "gewonnen",
+    "ergebnis": "1:1",
+    "tore": 2,
+    "ausgewertet": "2026-12-28T06:41:28+00:00"
   },
   {
     "spiel_id": 562030,
@@ -7883,7 +7913,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 15,
     "gast_spiele": 15,
-    "status": "offen"
+    "status": "gewonnen",
+    "ergebnis": "2:2",
+    "tore": 4,
+    "ausgewertet": "2026-12-28T06:41:28+00:00"
   },
   {
     "spiel_id": 562031,
@@ -7897,7 +7930,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 15,
     "gast_spiele": 15,
-    "status": "offen"
+    "status": "gewonnen",
+    "ergebnis": "1:1",
+    "tore": 2,
+    "ausgewertet": "2026-12-28T06:41:28+00:00"
   },
   {
     "spiel_id": 562032,
@@ -7911,7 +7947,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 15,
     "gast_spiele": 15,
-    "status": "offen"
+    "status": "gewonnen",
+    "ergebnis": "1:2",
+    "tore": 3,
+    "ausgewertet": "2026-12-28T06:41:28+00:00"
   },
   {
     "spiel_id": 562033,
@@ -7925,7 +7964,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 15,
     "gast_spiele": 15,
-    "status": "offen"
+    "status": "gewonnen",
+    "ergebnis": "0:1",
+    "tore": 1,
+    "ausgewertet": "2026-12-28T06:41:28+00:00"
   },
   {
     "spiel_id": 562034,
@@ -7939,7 +7981,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 15,
     "gast_spiele": 15,
-    "status": "offen"
+    "status": "verloren",
+    "ergebnis": "0:0",
+    "tore": 0,
+    "ausgewertet": "2026-12-28T06:41:28+00:00"
   },
   {
     "spiel_id": 562035,
@@ -7953,7 +7998,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 15,
     "gast_spiele": 15,
-    "status": "offen"
+    "status": "gewonnen",
+    "ergebnis": "1:1",
+    "tore": 2,
+    "ausgewertet": "2026-12-28T06:41:28+00:00"
   },
   {
     "spiel_id": 562036,
@@ -7967,7 +8015,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 15,
     "gast_spiele": 15,
-    "status": "offen"
+    "status": "gewonnen",
+    "ergebnis": "2:1",
+    "tore": 3,
+    "ausgewertet": "2026-12-28T06:41:28+00:00"
   },
   {
     "spiel_id": 560710,
@@ -7981,7 +8032,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 14,
     "gast_spiele": 15,
-    "status": "offen"
+    "status": "gewonnen",
+    "ergebnis": "1:1",
+    "tore": 2,
+    "ausgewertet": "2026-12-28T06:41:28+00:00"
   },
   {
     "spiel_id": 560707,
@@ -7995,7 +8049,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 15,
     "gast_spiele": 15,
-    "status": "offen"
+    "status": "gewonnen",
+    "ergebnis": "1:2",
+    "tore": 3,
+    "ausgewertet": "2026-12-28T06:41:28+00:00"
   },
   {
     "spiel_id": 560706,
@@ -9225,6 +9282,118 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 14,
     "gast_spiele": 13,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 558461,
+    "spiel": "Genoa CFC – AC Monza",
+    "wettbewerb": "Serie A",
+    "anpfiff": "2027-01-05T17:30:00Z",
+    "erstellt": "2026-12-28T06:41:28+00:00",
+    "richtung": "Unter",
+    "linie": 3.5,
+    "wahrscheinlichkeit": 0.6412,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 15,
+    "gast_spiele": 14,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 558462,
+    "spiel": "Venezia FC – AS Roma",
+    "wettbewerb": "Serie A",
+    "anpfiff": "2027-01-05T17:30:00Z",
+    "erstellt": "2026-12-28T06:41:28+00:00",
+    "richtung": "Über",
+    "linie": 1.5,
+    "wahrscheinlichkeit": 0.7843,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 15,
+    "gast_spiele": 15,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 560732,
+    "spiel": "Arsenal FC – Brentford FC",
+    "wettbewerb": "Premier League",
+    "anpfiff": "2027-01-05T19:30:00Z",
+    "erstellt": "2026-12-28T06:41:28+00:00",
+    "richtung": "Über",
+    "linie": 1.5,
+    "wahrscheinlichkeit": 0.7606,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 15,
+    "gast_spiele": 15,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 560735,
+    "spiel": "Brighton & Hove Albion FC – AFC Bournemouth",
+    "wettbewerb": "Premier League",
+    "anpfiff": "2027-01-05T19:30:00Z",
+    "erstellt": "2026-12-28T06:41:28+00:00",
+    "richtung": "Über",
+    "linie": 1.5,
+    "wahrscheinlichkeit": 0.7693,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 15,
+    "gast_spiele": 15,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 560736,
+    "spiel": "Nottingham Forest FC – Hull City AFC",
+    "wettbewerb": "Premier League",
+    "anpfiff": "2027-01-05T19:30:00Z",
+    "erstellt": "2026-12-28T06:41:28+00:00",
+    "richtung": "Unter",
+    "linie": 3.5,
+    "wahrscheinlichkeit": 0.7607,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 15,
+    "gast_spiele": 15,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 560738,
+    "spiel": "Everton FC – Aston Villa FC",
+    "wettbewerb": "Premier League",
+    "anpfiff": "2027-01-05T19:30:00Z",
+    "erstellt": "2026-12-28T06:41:28+00:00",
+    "richtung": "Über",
+    "linie": 1.5,
+    "wahrscheinlichkeit": 0.7866,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 15,
+    "gast_spiele": 15,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 558464,
+    "spiel": "AC Milan – ACF Fiorentina",
+    "wettbewerb": "Serie A",
+    "anpfiff": "2027-01-05T19:45:00Z",
+    "erstellt": "2026-12-28T06:41:28+00:00",
+    "richtung": "Unter",
+    "linie": 4.5,
+    "wahrscheinlichkeit": 0.7985,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 15,
+    "gast_spiele": 15,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 560739,
+    "spiel": "Sunderland AFC – Liverpool FC",
+    "wettbewerb": "Premier League",
+    "anpfiff": "2027-01-05T20:15:00Z",
+    "erstellt": "2026-12-28T06:41:28+00:00",
+    "richtung": "Unter",
+    "linie": 3.5,
+    "wahrscheinlichkeit": 0.7819,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 15,
+    "gast_spiele": 15,
     "status": "offen"
   }
 ]
