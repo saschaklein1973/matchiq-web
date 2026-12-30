@@ -477,9 +477,9 @@ spiel_id,spiel,wettbewerb,anpfiff,erstellt,richtung,linie,wahrscheinlichkeit,mod
 567395,CD Santa Clara – CF Estrela da Amadora,Primeira Liga,2026-12-27T15:30:00Z,2026-12-19T05:15:58+00:00,Über,1.5,0.7881,MatchIQ-V3-Poisson,13,14,gewonnen,4:0,4,2026-12-27T23:57:16+00:00
 560703,Manchester United FC – Nottingham Forest FC,Premier League,2026-12-27T16:30:00Z,2026-12-19T05:15:58+00:00,Über,1.5,0.7976,MatchIQ-V3-Poisson,15,14,gewonnen,2:0,2,2026-12-27T23:57:16+00:00
 560704,Crystal Palace FC – Arsenal FC,Premier League,2026-12-27T19:00:00Z,2026-12-19T05:15:58+00:00,Über,1.5,0.7905,MatchIQ-V3-Poisson,15,15,gewonnen,1:1,2,2026-12-27T23:57:16+00:00
-567399,CS Marítimo – Sporting Clube de Braga,Primeira Liga,2026-12-28T18:00:00Z,2026-12-20T00:59:41+00:00,Über,1.5,0.74,MatchIQ-V3-Poisson,12,13,offen,,,
-567398,Gil Vicente FC – FC Arouca,Primeira Liga,2026-12-28T18:45:00Z,2026-12-20T00:59:41+00:00,Über,1.5,0.6552,MatchIQ-V3-Poisson,14,13,offen,,,
-567394,FC Porto – CD Nacional,Primeira Liga,2026-12-28T20:45:00Z,2026-12-20T00:59:41+00:00,Über,1.5,0.7818,MatchIQ-V3-Poisson,12,14,offen,,,
+567399,CS Marítimo – Sporting Clube de Braga,Primeira Liga,2026-12-28T18:00:00Z,2026-12-20T00:59:41+00:00,Über,1.5,0.74,MatchIQ-V3-Poisson,12,13,gewonnen,0:2,2,2026-12-30T19:35:18+00:00
+567398,Gil Vicente FC – FC Arouca,Primeira Liga,2026-12-28T18:45:00Z,2026-12-20T00:59:41+00:00,Über,1.5,0.6552,MatchIQ-V3-Poisson,14,13,gewonnen,1:1,2,2026-12-30T19:35:18+00:00
+567394,FC Porto – CD Nacional,Primeira Liga,2026-12-28T20:45:00Z,2026-12-20T00:59:41+00:00,Über,1.5,0.7818,MatchIQ-V3-Poisson,12,14,gewonnen,3:1,4,2026-12-30T19:35:18+00:00
 562044,Wrexham AFC – Blackburn Rovers FC,Championship,2026-12-29T18:00:00Z,2026-12-21T05:44:13+00:00,Über,1.5,0.7665,MatchIQ-V3-Poisson,15,15,verloren,0:1,1,2026-12-30T02:43:30+00:00
 567393,Casa Pia AC – FC Famalicão,Primeira Liga,2026-12-29T18:45:00Z,2026-12-21T05:44:13+00:00,Über,1.5,0.7569,MatchIQ-V3-Poisson,15,14,gewonnen,2:2,4,2026-12-30T02:43:30+00:00
 560716,Hull City AFC – Leeds United FC,Premier League,2026-12-29T19:30:00Z,2026-12-21T05:44:13+00:00,Unter,3.5,0.7874,MatchIQ-V3-Poisson,15,15,verloren,0:5,5,2026-12-30T02:43:30+00:00
@@ -577,3 +577,6 @@ spiel_id,spiel,wettbewerb,anpfiff,erstellt,richtung,linie,wahrscheinlichkeit,mod
 560741,Ipswich Town FC – Coventry City FC,Premier League,2027-01-06T19:30:00Z,2026-12-29T02:58:32+00:00,Über,1.5,0.774,MatchIQ-V3-Poisson,15,15,offen,,,
 558467,SS Lazio – FC Internazionale Milano,Serie A,2027-01-06T19:45:00Z,2026-12-29T02:58:32+00:00,Über,2.5,0.6888,MatchIQ-V3-Poisson,15,15,offen,,,
 560733,Leeds United FC – Manchester City FC,Premier League,2027-01-06T20:15:00Z,2026-12-29T02:58:32+00:00,Über,1.5,0.7502,MatchIQ-V3-Poisson,15,15,offen,,,
+558460,US Sassuolo Calcio – Udinese Calcio,Serie A,2027-01-07T17:30:00Z,2026-12-30T19:35:18+00:00,Unter,4.5,0.799,MatchIQ-V3-Poisson,15,15,offen,,,
+558463,SSC Napoli – Cagliari Calcio,Serie A,2027-01-07T19:45:00Z,2026-12-30T19:35:18+00:00,Unter,3.5,0.7394,MatchIQ-V3-Poisson,15,15,offen,,,
+560734,Manchester United FC – Newcastle United FC,Premier League,2027-01-07T20:00:00Z,2026-12-30T19:35:18+00:00,Unter,4.5,0.7889,MatchIQ-V3-Poisson,15,15,offen,,,

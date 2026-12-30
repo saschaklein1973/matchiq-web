@@ -8134,7 +8134,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 12,
     "gast_spiele": 13,
-    "status": "offen"
+    "status": "gewonnen",
+    "ergebnis": "0:2",
+    "tore": 2,
+    "ausgewertet": "2026-12-30T19:35:18+00:00"
   },
   {
     "spiel_id": 567398,
@@ -8148,7 +8151,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 14,
     "gast_spiele": 13,
-    "status": "offen"
+    "status": "gewonnen",
+    "ergebnis": "1:1",
+    "tore": 2,
+    "ausgewertet": "2026-12-30T19:35:18+00:00"
   },
   {
     "spiel_id": 567394,
@@ -8162,7 +8168,10 @@
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 12,
     "gast_spiele": 14,
-    "status": "offen"
+    "status": "gewonnen",
+    "ergebnis": "3:1",
+    "tore": 4,
+    "ausgewertet": "2026-12-30T19:35:18+00:00"
   },
   {
     "spiel_id": 562044,
@@ -9568,6 +9577,48 @@
     "richtung": "Über",
     "linie": 1.5,
     "wahrscheinlichkeit": 0.7502,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 15,
+    "gast_spiele": 15,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 558460,
+    "spiel": "US Sassuolo Calcio – Udinese Calcio",
+    "wettbewerb": "Serie A",
+    "anpfiff": "2027-01-07T17:30:00Z",
+    "erstellt": "2026-12-30T19:35:18+00:00",
+    "richtung": "Unter",
+    "linie": 4.5,
+    "wahrscheinlichkeit": 0.799,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 15,
+    "gast_spiele": 15,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 558463,
+    "spiel": "SSC Napoli – Cagliari Calcio",
+    "wettbewerb": "Serie A",
+    "anpfiff": "2027-01-07T19:45:00Z",
+    "erstellt": "2026-12-30T19:35:18+00:00",
+    "richtung": "Unter",
+    "linie": 3.5,
+    "wahrscheinlichkeit": 0.7394,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 15,
+    "gast_spiele": 15,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 560734,
+    "spiel": "Manchester United FC – Newcastle United FC",
+    "wettbewerb": "Premier League",
+    "anpfiff": "2027-01-07T20:00:00Z",
+    "erstellt": "2026-12-30T19:35:18+00:00",
+    "richtung": "Unter",
+    "linie": 4.5,
+    "wahrscheinlichkeit": 0.7889,
     "modell": "MatchIQ-V3-Poisson",
     "heim_spiele": 15,
     "gast_spiele": 15,
