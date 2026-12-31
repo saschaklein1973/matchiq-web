@@ -9647,5 +9647,47 @@
     "heim_spiele": 15,
     "gast_spiele": 15,
     "status": "offen"
+  },
+  {
+    "spiel_id": 558791,
+    "spiel": "FC Twente '65 – Fortuna Sittard",
+    "wettbewerb": "Eredivisie",
+    "anpfiff": "2027-01-08T19:00:00Z",
+    "erstellt": "2026-12-31T17:55:17+00:00",
+    "richtung": "Über",
+    "linie": 1.5,
+    "wahrscheinlichkeit": 0.7922,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 14,
+    "gast_spiele": 15,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 565908,
+    "spiel": "Borussia Dortmund – 1. FSV Mainz 05",
+    "wettbewerb": "Bundesliga",
+    "anpfiff": "2027-01-08T19:30:00Z",
+    "erstellt": "2026-12-31T17:55:17+00:00",
+    "richtung": "Unter",
+    "linie": 4.5,
+    "wahrscheinlichkeit": 0.7608,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 13,
+    "gast_spiele": 13,
+    "status": "offen"
+  },
+  {
+    "spiel_id": 564809,
+    "spiel": "Elche CF – Getafe CF",
+    "wettbewerb": "Primera Division",
+    "anpfiff": "2027-01-08T20:00:00Z",
+    "erstellt": "2026-12-31T17:55:17+00:00",
+    "richtung": "Unter",
+    "linie": 3.5,
+    "wahrscheinlichkeit": 0.7636,
+    "modell": "MatchIQ-V3-Poisson",
+    "heim_spiele": 15,
+    "gast_spiele": 15,
+    "status": "offen"
   }
 ]

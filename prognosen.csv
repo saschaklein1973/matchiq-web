@@ -580,3 +580,6 @@ spiel_id,spiel,wettbewerb,anpfiff,erstellt,richtung,linie,wahrscheinlichkeit,mod
 558460,US Sassuolo Calcio – Udinese Calcio,Serie A,2027-01-07T17:30:00Z,2026-12-30T19:35:18+00:00,Unter,4.5,0.799,MatchIQ-V3-Poisson,15,15,offen,,,
 558463,SSC Napoli – Cagliari Calcio,Serie A,2027-01-07T19:45:00Z,2026-12-30T19:35:18+00:00,Unter,3.5,0.7394,MatchIQ-V3-Poisson,15,15,offen,,,
 560734,Manchester United FC – Newcastle United FC,Premier League,2027-01-07T20:00:00Z,2026-12-30T19:35:18+00:00,Unter,4.5,0.7889,MatchIQ-V3-Poisson,15,15,offen,,,
+558791,FC Twente '65 – Fortuna Sittard,Eredivisie,2027-01-08T19:00:00Z,2026-12-31T17:55:17+00:00,Über,1.5,0.7922,MatchIQ-V3-Poisson,14,15,offen,,,
+565908,Borussia Dortmund – 1. FSV Mainz 05,Bundesliga,2027-01-08T19:30:00Z,2026-12-31T17:55:17+00:00,Unter,4.5,0.7608,MatchIQ-V3-Poisson,13,13,offen,,,
+564809,Elche CF – Getafe CF,Primera Division,2027-01-08T20:00:00Z,2026-12-31T17:55:17+00:00,Unter,3.5,0.7636,MatchIQ-V3-Poisson,15,15,offen,,,
