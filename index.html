@@ -5,7 +5,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#151f2d">
-  <title>MatchIQ 4.0 – Premium Edition</title>
+  <meta name="matchiq-version" content="4.0.1">
+  <title>MatchIQ 4.0.1 – Premium Edition</title>
   <style>
     * { box-sizing: border-box; }
     body {
@@ -100,7 +101,7 @@
 body {font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif; color:var(--ink); background:radial-gradient(ellipse at 12% 0%,#25485b 0%,transparent 42%),radial-gradient(ellipse at 100% 30%,#24324e 0%,transparent 45%),#151f2d; min-height:100vh; background-attachment:fixed;}
 header {max-width:1000px;margin:auto;padding:32px 24px 24px;background:transparent;border-bottom:1px solid #ffffff15;}
 header h1 {font-size:clamp(2rem,6vw,3rem);letter-spacing:-.06em;color:#eaf8ff;text-shadow:0 4px 20px #70e8d344;}
-header h1::after {content:'4.0 / PREMIUM';display:block;font-size:.65rem;letter-spacing:.24em;color:var(--accent);margin-top:8px;font-weight:600;}
+header h1::after {content:'4.0.1 / PREMIUM';display:block;font-size:.65rem;letter-spacing:.24em;color:var(--accent);margin-top:8px;font-weight:600;}
 .subtitle {color:var(--dim);margin-bottom:0;}
 main {max-width:1000px;padding:22px;}
 .card {background:linear-gradient(145deg,#2c4054e8,#1b293be8 65%);border:1px solid #a6d7f326;border-radius:26px;box-shadow:0 20px 45px #08111d66,inset 0 1px 0 #ffffff17;padding:24px;min-width:0;}
@@ -178,11 +179,23 @@ progress::-moz-progress-bar {background:linear-gradient(180deg,#b7f9e9,#52d5bf 5
 #lab-quoten-info {overflow-wrap:anywhere;}
 @media(max-width:700px){.nav{grid-template-columns:repeat(2,minmax(0,1fr));}.nav-button:last-child{grid-column:1/-1;}}
 @media(max-width:520px){.lab-hero{padding:14px;}.lab-actions button{flex:1 1 100%;}.lab-table{min-width:410px;}.lab-head button{width:100%;}}
+
+/* 4.0.1: Versionsprüfung direkt im Kopfbereich */
+.matchiq-header-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;}
+.matchiq-update-area{flex:0 0 auto;padding-top:4px;text-align:right;}
+.matchiq-update{padding:10px 15px;white-space:nowrap;min-height:44px;}
+#matchiq-update-status{max-width:100%;margin:12px 0 0;text-align:right;overflow-wrap:anywhere;}
+.matchiq-update:disabled{opacity:.65;cursor:wait;}
+@media(max-width:520px){.matchiq-update{font-size:.82rem;padding:10px 11px;}.matchiq-header-top{gap:8px;}}
 </style>
 </head>
 <body>
   <header>
-    <h1>⚽ MatchIQ</h1>
+    <div class="matchiq-header-top">
+      <h1>⚽ MatchIQ</h1>
+      <div class="matchiq-update-area"><button type="button" class="matchiq-update" id="matchiq-update">↻ Update</button></div>
+    </div>
+    <p id="matchiq-update-status" class="muted" role="status" aria-live="polite" hidden></p>
     <p class="subtitle">Dein persönlicher KI-Sportanalyst</p>
   </header>
 
@@ -265,6 +278,48 @@ progress::-moz-progress-bar {background:linear-gradient(180deg,#b7f9e9,#52d5bf 5
 
   <script>
   "use strict";
+
+  const APP_VERSION = "4.0.1";
+  function compareAppVersions(a,b) {
+    if (!/^\d+\.\d+(?:\.\d+)?$/.test(a) || !/^\d+\.\d+(?:\.\d+)?$/.test(b)) return null;
+    const x=a.split(".").map(Number), y=b.split(".").map(Number);
+    for(let i=0;i<3;i++){const d=(x[i]||0)-(y[i]||0);if(d) return Math.sign(d);}
+    return 0;
+  }
+  async function checkAppUpdate() {
+    const button=document.getElementById("matchiq-update"), status=document.getElementById("matchiq-update-status");
+    if(button.disabled)return;
+    const show = message => {status.hidden=false;status.textContent=message;};
+    if(!/^https?:$/.test(location.protocol)){show("Versionsprüfung erst in der online veröffentlichten App möglich.");return;}
+    button.disabled=true;button.textContent="Prüfe …";show("Suche nach neuer Version …");
+    const controller=new AbortController(), timer=setTimeout(()=>controller.abort(),15000);
+    try {
+      const url=new URL(location.href);
+      url.hash="";
+      url.searchParams.set("_matchiq_update",String(Date.now()));
+      const response=await fetch(url.href,{cache:"no-store",signal:controller.signal});
+      if(!response.ok)throw Error("HTTP "+response.status);
+      const html=await response.text();
+      const page=new DOMParser().parseFromString(html,"text/html");
+      const onlineVersion=page.querySelector('meta[name="matchiq-version"]')?.content?.trim();
+      const newer=compareAppVersions(onlineVersion||"",APP_VERSION);
+      if(newer===null){show("Online-Version nicht erkennbar. Bitte warte auf die Veröffentlichung und versuche es erneut.");return;}
+      if(newer>0){
+        show("Neue Version "+onlineVersion+" gefunden. App wird aktualisiert …");
+        location.replace(url.href+location.hash);
+      }else if(newer===0){
+        show("Du hast bereits die aktuelle Version "+APP_VERSION+".");
+      }else{
+        show("Online ist noch Version "+onlineVersion+". Warte auf die Veröffentlichung.");
+      }
+    } catch (error) {
+      show("Update-Prüfung derzeit nicht möglich. Bitte erneut versuchen.");
+    } finally {
+      clearTimeout(timer);button.disabled=false;button.textContent="↻ Update";
+    }
+  }
+  document.getElementById("matchiq-update").addEventListener("click",checkAppUpdate);
+
   const datumFormat = new Intl.DateTimeFormat("de-DE", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
   const zeitFormat = new Intl.DateTimeFormat("de-DE", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" });
   const tagFormat = new Intl.DateTimeFormat("sv-SE", { year: "numeric", month: "2-digit", day: "2-digit" });
