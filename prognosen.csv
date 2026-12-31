@@ -497,14 +497,14 @@ spiel_id,spiel,wettbewerb,anpfiff,erstellt,richtung,linie,wahrscheinlichkeit,mod
 560720,Everton FC – Manchester City FC,Premier League,2026-12-29T20:15:00Z,2026-12-21T05:44:13+00:00,Über,1.5,0.778,MatchIQ-V3-Poisson,15,15,verloren,0:0,0,2026-12-30T02:43:30+00:00
 562041,Southampton FC – West Ham United FC,Championship,2026-12-29T20:15:00Z,2026-12-21T05:44:13+00:00,Über,1.5,0.7629,MatchIQ-V3-Poisson,15,15,gewonnen,0:3,3,2026-12-30T02:43:30+00:00
 567397,Sport Lisboa e Benfica – Sporting Clube de Portugal,Primeira Liga,2026-12-29T20:45:00Z,2026-12-21T05:44:13+00:00,Unter,4.5,0.7907,MatchIQ-V3-Poisson,13,14,gewonnen,3:1,4,2026-12-30T02:43:30+00:00
-560712,Fulham FC – Arsenal FC,Premier League,2026-12-30T19:30:00Z,2026-12-22T06:46:05+00:00,Unter,3.5,0.7611,MatchIQ-V3-Poisson,15,15,offen,,,
-560713,Coventry City FC – Brentford FC,Premier League,2026-12-30T19:30:00Z,2026-12-22T06:46:05+00:00,Unter,3.5,0.6397,MatchIQ-V3-Poisson,15,15,offen,,,
-560715,Newcastle United FC – Nottingham Forest FC,Premier League,2026-12-30T19:30:00Z,2026-12-22T06:46:05+00:00,Über,1.5,0.7467,MatchIQ-V3-Poisson,15,15,offen,,,
-560717,Manchester United FC – Sunderland AFC,Premier League,2026-12-30T19:30:00Z,2026-12-22T06:46:05+00:00,Unter,3.5,0.6298,MatchIQ-V3-Poisson,15,15,offen,,,
-560721,Crystal Palace FC – AFC Bournemouth,Premier League,2026-12-30T19:30:00Z,2026-12-22T06:46:05+00:00,Unter,4.5,0.7768,MatchIQ-V3-Poisson,15,15,offen,,,
-560714,Aston Villa FC – Liverpool FC,Premier League,2026-12-30T20:15:00Z,2026-12-22T06:46:05+00:00,Über,1.5,0.7609,MatchIQ-V3-Poisson,15,15,offen,,,
-560718,Ipswich Town FC – Chelsea FC,Premier League,2026-12-30T20:15:00Z,2026-12-22T06:46:05+00:00,Unter,4.5,0.7899,MatchIQ-V3-Poisson,15,15,offen,,,
-567400,GD Estoril Praia – FC Alverca,Primeira Liga,2026-12-30T20:15:00Z,2026-12-22T06:46:05+00:00,Über,1.5,0.7376,MatchIQ-V3-Poisson,13,13,offen,,,
+560712,Fulham FC – Arsenal FC,Premier League,2026-12-30T19:30:00Z,2026-12-22T06:46:05+00:00,Unter,3.5,0.7611,MatchIQ-V3-Poisson,15,15,gewonnen,1:2,3,2026-12-31T01:04:21+00:00
+560713,Coventry City FC – Brentford FC,Premier League,2026-12-30T19:30:00Z,2026-12-22T06:46:05+00:00,Unter,3.5,0.6397,MatchIQ-V3-Poisson,15,15,verloren,1:3,4,2026-12-31T01:04:21+00:00
+560715,Newcastle United FC – Nottingham Forest FC,Premier League,2026-12-30T19:30:00Z,2026-12-22T06:46:05+00:00,Über,1.5,0.7467,MatchIQ-V3-Poisson,15,15,gewonnen,2:2,4,2026-12-31T01:04:21+00:00
+560717,Manchester United FC – Sunderland AFC,Premier League,2026-12-30T19:30:00Z,2026-12-22T06:46:05+00:00,Unter,3.5,0.6298,MatchIQ-V3-Poisson,15,15,gewonnen,2:0,2,2026-12-31T01:04:21+00:00
+560721,Crystal Palace FC – AFC Bournemouth,Premier League,2026-12-30T19:30:00Z,2026-12-22T06:46:05+00:00,Unter,4.5,0.7768,MatchIQ-V3-Poisson,15,15,gewonnen,0:2,2,2026-12-31T01:04:21+00:00
+560714,Aston Villa FC – Liverpool FC,Premier League,2026-12-30T20:15:00Z,2026-12-22T06:46:05+00:00,Über,1.5,0.7609,MatchIQ-V3-Poisson,15,15,gewonnen,2:5,7,2026-12-31T01:04:21+00:00
+560718,Ipswich Town FC – Chelsea FC,Premier League,2026-12-30T20:15:00Z,2026-12-22T06:46:05+00:00,Unter,4.5,0.7899,MatchIQ-V3-Poisson,15,15,gewonnen,0:4,4,2026-12-31T01:04:21+00:00
+567400,GD Estoril Praia – FC Alverca,Primeira Liga,2026-12-30T20:15:00Z,2026-12-22T06:46:05+00:00,Über,1.5,0.7376,MatchIQ-V3-Poisson,13,13,gewonnen,1:1,2,2026-12-31T01:04:21+00:00
 562059,Millwall FC – Wolverhampton Wanderers FC,Championship,2027-01-01T12:30:00Z,2026-12-24T17:16:50+00:00,Unter,3.5,0.7481,MatchIQ-V3-Poisson,15,15,offen,,,
 562049,Middlesbrough FC – Preston North End FC,Championship,2027-01-01T15:00:00Z,2026-12-24T17:16:50+00:00,Über,1.5,0.7602,MatchIQ-V3-Poisson,15,15,offen,,,
 562050,Southampton FC – Cardiff City FC,Championship,2027-01-01T15:00:00Z,2026-12-24T17:16:50+00:00,Unter,3.5,0.6358,MatchIQ-V3-Poisson,15,15,offen,,,
